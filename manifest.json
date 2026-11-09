@@ -1,15 +1,15 @@
 {
  "schema_version": 1,
- "generated": "2026-11-02T10:38:22",
- "meetings": 129616,
+ "generated": "2026-11-09T10:37:13",
+ "meetings": 129582,
  "shards": [
   {
    "file": "ca-ab.json",
    "country": "CA",
    "state": "AB",
    "meetings": 985,
-   "bytes": 514944,
-   "sha256": "ee537dd11cd851bb1f0e43ce8c4398ebb36b2de08ea22e9f64fc33c593743f06",
+   "bytes": 515128,
+   "sha256": "a3107c22fd20d5f1bf1b40c391d2d049274edf0d8feca10170afdf96e005bd8f",
    "with_coords": 832,
    "feeds": [
     "area78.org",
@@ -123,10 +123,10 @@
    "file": "ca-bc.json",
    "country": "CA",
    "state": "BC",
-   "meetings": 1677,
-   "bytes": 819774,
-   "sha256": "63a0d2e82912dd6cde8db18d04e58dcf48b11d9ab2cb5b905bdd7a6634299be0",
-   "with_coords": 1433,
+   "meetings": 1681,
+   "bytes": 822561,
+   "sha256": "2c3049990b8edcd527de8db693c9d5f4e20760ff7e5bcdda25cad6c5917e6ffe",
+   "with_coords": 1437,
    "feeds": [
     "aavictoria.ca",
     "area78.org",
@@ -174,6 +174,7 @@
     200997,
     201000,
     201001,
+    201004,
     201005,
     201006,
     201008,
@@ -239,10 +240,10 @@
    "file": "ca-mb.json",
    "country": "CA",
    "state": "MB",
-   "meetings": 407,
-   "bytes": 170403,
-   "sha256": "d68248bb70aa8d25c73e804a234ae0713090ed1f05f50bd8ca1b00e9a840c5a5",
-   "with_coords": 331,
+   "meetings": 406,
+   "bytes": 169963,
+   "sha256": "bc56a71aa09da360d887da1778dd94bdc89681b4eeeb4e10b8fe4f854df9e619",
+   "with_coords": 330,
    "feeds": [
     "aamanitoba.org"
    ],
@@ -485,10 +486,10 @@
    "file": "ca-on.json",
    "country": "CA",
    "state": "ON",
-   "meetings": 1245,
-   "bytes": 689866,
-   "sha256": "0dbff46bb009ab0140459efb8b5042615b47a9d40893c4ad9bb73e00492a3b58",
-   "with_coords": 1022,
+   "meetings": 1244,
+   "bytes": 679780,
+   "sha256": "386b1faed489d7b101d0f1db083d0b3682d5e8a6ad71a2cbc98ae16adb7fccb1",
+   "with_coords": 1021,
    "feeds": [
     "aadistrict11.ca",
     "aahalton.org",
@@ -564,10 +565,10 @@
    "file": "ca-qc.json",
    "country": "CA",
    "state": "QC",
-   "meetings": 1399,
-   "bytes": 710888,
-   "sha256": "a888e1c38645b8adac51a7c90355f6236d788cb9f5b3e4ae3da25530bf58dfd3",
-   "with_coords": 1179,
+   "meetings": 1398,
+   "bytes": 709483,
+   "sha256": "f0bd3e697817879e6d5072ab278f3dc253849954904957b6865748872891febd",
+   "with_coords": 1178,
    "feeds": [
     "meetings.aa-quebec.org",
     "ottawaaa.org"
@@ -713,21 +714,22 @@
    "file": "ca-yt.json",
    "country": "CA",
    "state": "YT",
-   "meetings": 27,
-   "bytes": 15120,
-   "sha256": "bdd591929f3bc6294867e57c554fbcac360c51c50378576fc935712b8ac2b2e2",
-   "with_coords": 21,
+   "meetings": 28,
+   "bytes": 15681,
+   "sha256": "aa41023ba8b869a39f859cb631648ad59cfc33d31b63a46261f9a1db7fc2ba78",
+   "with_coords": 22,
    "feeds": [
     "bcyukonaa.org"
    ],
    "bbox": [
-    60.1665,
+    60.1636,
     -139.4356,
     64.0628,
-    -133.3474
+    -132.7222
    ],
    "cells": [
     216090,
+    216094,
     216809,
     218973,
     221841
@@ -759,10 +761,10 @@
    "file": "us-al.json",
    "country": "US",
    "state": "AL",
-   "meetings": 1009,
-   "bytes": 462662,
-   "sha256": "b825385c603fe7f338f41844a5b99ad259a621e028e2666c344cfa87ba09e8d5",
-   "with_coords": 969,
+   "meetings": 1010,
+   "bytes": 463413,
+   "sha256": "590c134c5c602642f3fa3f9f36eeaf2babfb31f259d43daffebbc4e5f0f350ef",
+   "with_coords": 970,
    "feeds": [
     "aaauburn.org",
     "aahuntsvilleal.com",
@@ -824,10 +826,10 @@
    "file": "us-ar.json",
    "country": "US",
    "state": "AR",
-   "meetings": 816,
-   "bytes": 406300,
-   "sha256": "ad0212dc0f09e771ae5e0ce3a8af033a1d3407ab99bfda419bd853c11910d4ce",
-   "with_coords": 793,
+   "meetings": 819,
+   "bytes": 408266,
+   "sha256": "534993c8ab35dbbc344ba9223a7470ef38e4809035a72f37ae684f297457b314",
+   "with_coords": 796,
    "feeds": [
     "aafsig.org",
     "arkansascentraloffice.org",
@@ -896,9 +898,9 @@
    "file": "us-az.json",
    "country": "US",
    "state": "AZ",
-   "meetings": 3513,
-   "bytes": 1656283,
-   "sha256": "f9e23d37889c311d1034a671e61a4f0e57b5688cea946ad8d17e6b25af6b835b",
+   "meetings": 3503,
+   "bytes": 1650874,
+   "sha256": "03a699e5bbabf4e2a0f920619022d1837e89d5959cedcec1c5f9a5bc51661e3a",
    "with_coords": 2925,
    "feeds": [
     "aamesaaz.org",
@@ -936,7 +938,6 @@
     175820,
     176530,
     176531,
-    176534,
     176535,
     176536,
     176538,
@@ -990,10 +991,10 @@
    "file": "us-ca.json",
    "country": "US",
    "state": "CA",
-   "meetings": 19479,
-   "bytes": 8753014,
-   "sha256": "e73a1d328cd369c7eba8f9ab8ee2752710550f3d0f7d5a07d45ed2279dd16935",
-   "with_coords": 16116,
+   "meetings": 19473,
+   "bytes": 8749981,
+   "sha256": "a9f5b98cf0aeb10018b81bc67e72bc2a4e5bc4c840454c79ef8c95fa435c882b",
+   "with_coords": 16103,
    "feeds": [
     "aa-san-mateo.org",
     "aa-tulareco.org",
@@ -1174,10 +1175,10 @@
    "file": "us-co.json",
    "country": "US",
    "state": "CO",
-   "meetings": 2538,
-   "bytes": 1088218,
-   "sha256": "fae167815a33e402dcfbf8e176463e7ec24a2ec5c257d39f596d7138650fb690",
-   "with_coords": 2301,
+   "meetings": 2539,
+   "bytes": 1088751,
+   "sha256": "c386a17263520e1fea7f37c54243fcd2729ac8070c84a8862bd9afe4089267d6",
+   "with_coords": 2302,
    "feeds": [
     "aa-westerncolorado.com",
     "bouldercountyaa.com",
@@ -1273,8 +1274,8 @@
    "country": "US",
    "state": "CT",
    "meetings": 1841,
-   "bytes": 887557,
-   "sha256": "3aeab3069682aba78da13ece9a92ce7e8ca7895ba195c203c4895cf9daeb250e",
+   "bytes": 887552,
+   "sha256": "11b5e0be484037a8595f79404b218c0cc44a5d3fa1b182005f7a3ddcde5e57fe",
    "with_coords": 1561,
    "feeds": [
     "ct-aa.org",
@@ -1305,8 +1306,8 @@
    "country": "US",
    "state": "DC",
    "meetings": 423,
-   "bytes": 212514,
-   "sha256": "887880f1b074ebdb29792c133ff6449ee5bf80bb41b1fe94010a99468c1f4013",
+   "bytes": 212815,
+   "sha256": "71374f90784ea095602a1829e291e5ce90f237bf498ca1c70e14478948ed2695",
    "with_coords": 281,
    "feeds": [
     "aa-dc.org"
@@ -1327,8 +1328,8 @@
    "country": "US",
    "state": "DE",
    "meetings": 211,
-   "bytes": 98509,
-   "sha256": "fc497ec2d81b283abeca14f2987b4e071ec4a1773e0dac24f6bdf64fff73c178",
+   "bytes": 98609,
+   "sha256": "e4b93071d740106bcd7d22dae8c3a7c73af731610819cee612467f0e0b615e47",
    "with_coords": 187,
    "feeds": [
     "aacentralohio.org",
@@ -1350,10 +1351,10 @@
    "file": "us-fl.json",
    "country": "US",
    "state": "FL",
-   "meetings": 7448,
-   "bytes": 3225565,
-   "sha256": "16cbb82d77bde60e8202c523e352349910e4413998718a14780c5e36555426b3",
-   "with_coords": 6792,
+   "meetings": 7450,
+   "bytes": 3226920,
+   "sha256": "85044f4f5021716734cb9fee29fd20c10b9fa4a6fb25961c0233282bfae6e1db",
+   "with_coords": 6794,
    "feeds": [
     "aa-palmbeachcounty.org",
     "aabroward.org",
@@ -1461,10 +1462,10 @@
    "file": "us-ga.json",
    "country": "US",
    "state": "GA",
-   "meetings": 3419,
-   "bytes": 1378535,
-   "sha256": "7ca202071e86b845c0069d41dcf00dae8c1265d079d4f441993f75e1f935fd46",
-   "with_coords": 3149,
+   "meetings": 3421,
+   "bytes": 1379102,
+   "sha256": "3b7712daf11528b65dda0d77232f0e552b92a74648f593bf969551cab8006ce6",
+   "with_coords": 3157,
    "feeds": [
     "aalansingmi.org",
     "atlantaaa.org",
@@ -1551,8 +1552,8 @@
    "country": "US",
    "state": "HI",
    "meetings": 515,
-   "bytes": 279878,
-   "sha256": "86a36f6821d3cb47f264bfae032260131ea901963f9399ea77b1beca6229e6f8",
+   "bytes": 279898,
+   "sha256": "764c239f913f3ba11506a3b6cd9df1df60a463a73c9c88d3b1285432bc244e0d",
    "with_coords": 384,
    "feeds": [
     "aamaui.org",
@@ -1682,10 +1683,10 @@
    "file": "us-id.json",
    "country": "US",
    "state": "ID",
-   "meetings": 842,
-   "bytes": 381213,
-   "sha256": "a4d8c1cea69a52d00394fadcec6301dbbd2bc12f8b844d0a80a5ff7d453d9198",
-   "with_coords": 771,
+   "meetings": 840,
+   "bytes": 380300,
+   "sha256": "8b713b98e41b11a76a08df1b75ed603a34ceb4f2ed9ae3b4845b1c0b0731b1e3",
+   "with_coords": 769,
    "feeds": [
     "area92aa.org",
     "cachevalleyaa.org",
@@ -1695,7 +1696,7 @@
    "bbox": [
     42.0945,
     -117.0577,
-    48.7329,
+    48.6844,
     -111.1093
    ],
    "cells": [
@@ -1758,9 +1759,9 @@
    "country": "US",
    "state": "IL",
    "meetings": 3625,
-   "bytes": 1328073,
-   "sha256": "fafd53de232ca2ef8a8a5e4641a905fef3f478da884ea96d3e2a16f7b99cc222",
-   "with_coords": 3520,
+   "bytes": 1327983,
+   "sha256": "2a4647592f3323c37fa24889dd206818bd0fa37a7c6d010b57180b25f060edb6",
+   "with_coords": 3519,
    "feeds": [
     "aa-district14.org",
     "aa-district18.org",
@@ -1776,6 +1777,7 @@
     "area22indiana.org",
     "chicagoaa.org",
     "district10nia.org",
+    "grandrapidsaa.org",
     "racinecentraloffice.org",
     "rockfordaa.org",
     "southernillinoisaa.org"
@@ -1842,10 +1844,10 @@
    "file": "us-in.json",
    "country": "US",
    "state": "IN",
-   "meetings": 1635,
-   "bytes": 762514,
-   "sha256": "a711177b58e0a9663390a18700ae1622a4598fde82b1151e69134dc5e1e6f391",
-   "with_coords": 1573,
+   "meetings": 1633,
+   "bytes": 761750,
+   "sha256": "061c2d2034177e499dc516c0265a6ea78040acec5ad900ea937a6de5d3e585db",
+   "with_coords": 1571,
    "feeds": [
     "aacincinnati.org",
     "aaftwayne.org",
@@ -1881,6 +1883,7 @@
     185948,
     185949,
     185950,
+    186665,
     186666,
     186667,
     186668,
@@ -1918,10 +1921,10 @@
    "file": "us-ks.json",
    "country": "US",
    "state": "KS",
-   "meetings": 1410,
-   "bytes": 690042,
-   "sha256": "ea7c0828386f6278399770db39033905fc4857c93b8279896c292490e040e847",
-   "with_coords": 1374,
+   "meetings": 1408,
+   "bytes": 689039,
+   "sha256": "df33ba8c47355df421aba7b7e246aa468ed0018d22dfbf288ac4502fb34951c6",
+   "with_coords": 1372,
    "feeds": [
     "aatopeka.org",
     "kc-aa.org",
@@ -2013,10 +2016,10 @@
    "file": "us-ky.json",
    "country": "US",
    "state": "KY",
-   "meetings": 1463,
-   "bytes": 773025,
-   "sha256": "24d7ab1f4d794dcb7a94ba98ee6a087b9c362b3c5fd45ada91ed7243f83d7a99",
-   "with_coords": 1342,
+   "meetings": 1473,
+   "bytes": 778403,
+   "sha256": "0269af2829e13e0a9dcd24883939cff2beb8ac6a6f961b078b6c64aa437a9b05",
+   "with_coords": 1352,
    "feeds": [
     "aacincinnati.org",
     "aavirginia.org",
@@ -2092,10 +2095,10 @@
    "file": "us-la.json",
    "country": "US",
    "state": "LA",
-   "meetings": 1071,
-   "bytes": 381459,
-   "sha256": "3aa21f9e3411105399a475f944daa81b07ecd121e32bfedb24643087881b83e4",
-   "with_coords": 1031,
+   "meetings": 1068,
+   "bytes": 380735,
+   "sha256": "3f9e21544b62645a3f83ac6977187f7d9ac2c228bb54ae5037d11f4a6bccb6c1",
+   "with_coords": 1027,
    "feeds": [
     "aa-acadiana.org",
     "aa-shreveport.org",
@@ -2153,10 +2156,10 @@
    "file": "us-ma.json",
    "country": "US",
    "state": "MA",
-   "meetings": 2869,
-   "bytes": 1091758,
-   "sha256": "1645a9a021d3004566edfe2ac697a6c85465e6c0242b40384f3e5cc70a83a6d1",
-   "with_coords": 2726,
+   "meetings": 2861,
+   "bytes": 1088929,
+   "sha256": "4fd68d47ba0621986026101618058240713c796b5faf5ffd98af6c1a8901ad83",
+   "with_coords": 2718,
    "feeds": [
     "aaboston.org",
     "capecodaa.net",
@@ -2165,7 +2168,7 @@
    "bbox": [
     41.2732,
     -72.3097,
-    42.8705,
+    42.8585,
     -69.9603
    ],
    "cells": [
@@ -2190,15 +2193,16 @@
    "file": "us-md.json",
    "country": "US",
    "state": "MD",
-   "meetings": 1689,
-   "bytes": 780126,
-   "sha256": "920852cb03cb16b7bc8523e457c53c0506d1dece8d7fabfb3aff9f89c303b61e",
-   "with_coords": 1356,
+   "meetings": 1693,
+   "bytes": 781931,
+   "sha256": "69a2710fb71ee07065ad7a7002e59a5c823411b4588a50e7aeebf2bf8646976e",
+   "with_coords": 1361,
    "feeds": [
     "aa-dc.org",
     "aalansingmi.org",
     "baltimoreaa.org",
     "hagerstownaa.org",
+    "ndiaa.org",
     "nemdaa.org",
     "ocaa.org",
     "westcentralaa.org"
@@ -2230,8 +2234,8 @@
    "country": "US",
    "state": "ME",
    "meetings": 880,
-   "bytes": 447941,
-   "sha256": "aa6a6036157d859198ef9a325f28ca21fd82ad3c23c2a1d0d5a2974725267a0a",
+   "bytes": 448367,
+   "sha256": "94df5e614ab2cc43dbc18500b50c44787343743f5b8c1a153a4cb44963978a48",
    "with_coords": 727,
    "feeds": [
     "aalansingmi.org",
@@ -2289,10 +2293,10 @@
    "file": "us-mi.json",
    "country": "US",
    "state": "MI",
-   "meetings": 4596,
-   "bytes": 2012153,
-   "sha256": "e0f3c4068829214ff3d8b7d55eb245ed1442b35af3283f0ff64f95e88b3b2b50",
-   "with_coords": 4142,
+   "meetings": 4600,
+   "bytes": 2014192,
+   "sha256": "e7c62c69b09970e1c9c15cf74a5fbb06ddc753fb9fa0353b2d4deb795ddc4541",
+   "with_coords": 4146,
    "feeds": [
     "aa-marquettecounty.org",
     "aa-semi.org",
@@ -2395,10 +2399,10 @@
    "file": "us-mn.json",
    "country": "US",
    "state": "MN",
-   "meetings": 2493,
-   "bytes": 1174851,
-   "sha256": "64adf74a89e13d61cbc69f792520973f1cccb970a179dce1d55f856cd40ea9cb",
-   "with_coords": 2372,
+   "meetings": 2492,
+   "bytes": 1174359,
+   "sha256": "a1bfdf37ec50777c677435600de7b43187d2fc61c8ae89a0203040aa68308a94",
+   "with_coords": 2371,
    "feeds": [
     "aaminneapolis.org",
     "aaminnesota.org"
@@ -2508,10 +2512,10 @@
    "file": "us-mo.json",
    "country": "US",
    "state": "MO",
-   "meetings": 2361,
-   "bytes": 1123553,
-   "sha256": "3a2301e62c1167081365e8dd0bfee5717314f4ea0bf4085f8847e38d4c766030",
-   "with_coords": 2170,
+   "meetings": 2368,
+   "bytes": 1126654,
+   "sha256": "1ee60710d247b0b132fd7a512be6fefe5f26400f338bcfe2332048bc89c464d8",
+   "with_coords": 2174,
    "feeds": [
     "aacomm.org",
     "aalansingmi.org",
@@ -2681,10 +2685,10 @@
    "file": "us-mt.json",
    "country": "US",
    "state": "MT",
-   "meetings": 851,
-   "bytes": 278246,
-   "sha256": "53ad690a91b316eebdb15b0cc8b8fbb813b70ec86f5eaac40c467e657f56d16b",
-   "with_coords": 805,
+   "meetings": 849,
+   "bytes": 277711,
+   "sha256": "aa368699c397e652aa2d039d6837df09da303613b0db887c915e098d4d290edd",
+   "with_coords": 804,
    "feeds": [
     "aa-montana.org",
     "aanorthdakota.org",
@@ -2726,7 +2730,6 @@
     195980,
     195982,
     195988,
-    195991,
     196691,
     196692,
     196695,
@@ -2776,10 +2779,10 @@
    "file": "us-nc.json",
    "country": "US",
    "state": "NC",
-   "meetings": 3106,
-   "bytes": 1556354,
-   "sha256": "faae6b3f91ed1e8b27a948b1f3b2bfcdd0083f9c868900fcb14d9140de8f8c78",
-   "with_coords": 2769,
+   "meetings": 3096,
+   "bytes": 1552091,
+   "sha256": "d818674640399b87da56543581428a0fd68716a1a3479c6d58e38ce4977b2616",
+   "with_coords": 2765,
    "feeds": [
     "aalansingmi.org",
     "aamyrtlebeach.org",
@@ -2940,8 +2943,8 @@
    "country": "US",
    "state": "NE",
    "meetings": 1289,
-   "bytes": 597005,
-   "sha256": "a9816a6b94bcf635a72378833377e1812b5d040c2bc5e60aeac51b7de80bca28",
+   "bytes": 596967,
+   "sha256": "ebafc077ef05d65a2785907dd9e23ba0fdfd398ebeeee943e915356f6a8457b2",
    "with_coords": 1178,
    "feeds": [
     "aa-iowa.org",
@@ -3065,10 +3068,10 @@
    "file": "us-nj.json",
    "country": "US",
    "state": "NJ",
-   "meetings": 2605,
-   "bytes": 1167998,
-   "sha256": "d5d069a7e4a41b22567a46c9c90d16d68c518fca10318af60df192b79c0b98cf",
-   "with_coords": 2294,
+   "meetings": 2607,
+   "bytes": 1169068,
+   "sha256": "cb1d572b20856e73275e9e68bd22564a02f9e3bf4fd614410ad8a26663ff4715",
+   "with_coords": 2296,
    "feeds": [
     "aasj.org",
     "capeatlanticaa.org",
@@ -3108,10 +3111,10 @@
    "file": "us-nm.json",
    "country": "US",
    "state": "NM",
-   "meetings": 1062,
-   "bytes": 525413,
-   "sha256": "3e76edb7a918938b8548a1765941193cd3e2d429f0561d523a483a44d0696dda",
-   "with_coords": 902,
+   "meetings": 1049,
+   "bytes": 520248,
+   "sha256": "abf18ce5b04760c36fb410bd4a7def649a51f55ca5cf53d922ba969d08f0bd11",
+   "with_coords": 895,
    "feeds": [
     "aaelpaso.org",
     "albuquerqueaa.org",
@@ -3178,10 +3181,10 @@
    "file": "us-nv.json",
    "country": "US",
    "state": "NV",
-   "meetings": 1882,
-   "bytes": 746038,
-   "sha256": "3816c88394ad5cc15bcd3f514ef9e2e7c502c3af08b27e5106d21eb5af35d2df",
-   "with_coords": 1708,
+   "meetings": 1883,
+   "bytes": 746178,
+   "sha256": "6c9e06febeab408d7bc50a8dcaa27435233239b80311566c175344ba5a453f32",
+   "with_coords": 1709,
    "feeds": [
     "idahoarea18aa.org",
     "lvcentraloffice.org",
@@ -3241,16 +3244,17 @@
    "file": "us-ny.json",
    "country": "US",
    "state": "NY",
-   "meetings": 7390,
-   "bytes": 3709922,
-   "sha256": "2be49423c1b832ac17ad8195eb841fc226e47ff7d681ae4ccd723ddc8883d48b",
-   "with_coords": 5561,
+   "meetings": 7379,
+   "bytes": 3711311,
+   "sha256": "ddb3e1aac9b06138bedcd4aa4dbbe8f6d8b5895714adb7877f294c12eddaa810",
+   "with_coords": 5581,
    "feeds": [
     "aaalbanyny.org",
     "aabinghamton.org",
     "aacincinnati.org",
     "aaithaca.org",
     "aajci.org",
+    "aaphoenix.org",
     "aasyracuse.org",
     "area59aa.org",
     "buffaloaany.org",
@@ -3350,10 +3354,10 @@
    "file": "us-oh.json",
    "country": "US",
    "state": "OH",
-   "meetings": 2986,
-   "bytes": 1408416,
-   "sha256": "50d591054d58031c2cfe7a604bf74ddc6409db47bbd18064f1712cc39aa6ecdf",
-   "with_coords": 2812,
+   "meetings": 2987,
+   "bytes": 1409203,
+   "sha256": "5db100ed25fe64f57e1afe94c924251f7d7df1896285c75cbd4ded9633b67e13",
+   "with_coords": 2813,
    "feeds": [
     "aacentralohio.org",
     "aacincinnati.org",
@@ -3438,10 +3442,10 @@
    "file": "us-ok.json",
    "country": "US",
    "state": "OK",
-   "meetings": 1517,
-   "bytes": 768797,
-   "sha256": "af6af6a7a6258584f98b1629d300b346f8fbe37ca4c9654de71c7ed5d17a6f6a",
-   "with_coords": 1451,
+   "meetings": 1518,
+   "bytes": 769308,
+   "sha256": "96f6ed927fd81dde8736b9ed79e6ece0c2add33f93d9454f6be2cd59c2135b66",
+   "with_coords": 1452,
    "feeds": [
     "aafsig.org",
     "aaneok.org",
@@ -3452,7 +3456,7 @@
     33.8809,
     -101.6306,
     36.9044,
-    -94.5414
+    -94.4784
    ],
    "cells": [
     178005,
@@ -3488,6 +3492,7 @@
     180168,
     180169,
     180170,
+    180171,
     180880,
     180882,
     180883,
@@ -3522,10 +3527,10 @@
    "file": "us-or.json",
    "country": "US",
    "state": "OR",
-   "meetings": 2205,
-   "bytes": 1036905,
-   "sha256": "3806616c4a22645a26342f14f1b2cebf2a275bb2087b4ec5bbeaf8c3c95ccdda",
-   "with_coords": 1863,
+   "meetings": 2215,
+   "bytes": 1062968,
+   "sha256": "86caf792f844a4106e45f5856e26e0f3ae90f9ecbc85d14683890cf793e2af58",
+   "with_coords": 1866,
    "feeds": [
     "aa-oregon.org",
     "aaalbanyny.org",
@@ -3615,10 +3620,10 @@
    "file": "us-pa.json",
    "country": "US",
    "state": "PA",
-   "meetings": 4442,
-   "bytes": 2511043,
-   "sha256": "afc9363970872172731eb3a53dd35c99dea357224b148ec40e1f2a9cbb5fc904",
-   "with_coords": 3996,
+   "meetings": 4443,
+   "bytes": 2511039,
+   "sha256": "30360169c7d67f8370945845a97cf1da58266db22f93ccdcfd00f7b18b9d5554",
+   "with_coords": 3997,
    "feeds": [
     "aaharrisburg.org",
     "aalv.org",
@@ -3708,10 +3713,10 @@
    "file": "us-pr.json",
    "country": "US",
    "state": "PR",
-   "meetings": 223,
-   "bytes": 83459,
-   "sha256": "805efbb9e0e31dc8a9477d21ce405bbd1e9eafe6f3ecfeb4eb41cd50fca65232",
-   "with_coords": 188,
+   "meetings": 225,
+   "bytes": 84245,
+   "sha256": "80d2418830d201239cb400e064239ea1e0cc40bff25fc3be064afb5afc411ad0",
+   "with_coords": 190,
    "feeds": [
     "pr-area77.org"
    ],
@@ -3735,8 +3740,8 @@
    "country": "US",
    "state": "RI",
    "meetings": 541,
-   "bytes": 249779,
-   "sha256": "f5c718e028ff250749409aa1359f12b7b95b52f299439233db109cbcfdae1c1f",
+   "bytes": 250080,
+   "sha256": "188bc86be8a44cd03a806ba48ed5ab9f593967e084a61a793fec6ac4117365ed",
    "with_coords": 446,
    "feeds": [
     "ct-aa.org",
@@ -3761,10 +3766,10 @@
    "file": "us-sc.json",
    "country": "US",
    "state": "SC",
-   "meetings": 1706,
-   "bytes": 848201,
-   "sha256": "1a744dd3f22caad19885422fb291f15ad48a4ca0f96a63f2a29ce896ba09e843",
-   "with_coords": 1618,
+   "meetings": 1705,
+   "bytes": 847884,
+   "sha256": "4d332b5bc75eab3cebffc0796ab65673c799301c3053d6d82ec638066d46d817",
+   "with_coords": 1610,
    "feeds": [
     "aamyrtlebeach.org",
     "aanorthcarolina.org",
@@ -3825,8 +3830,8 @@
    "country": "US",
    "state": "SD",
    "meetings": 405,
-   "bytes": 187827,
-   "sha256": "b4af5e5b3dcddd862d6762b03619ef125b66f67b3086eee140c010eedcd8ebde",
+   "bytes": 187829,
+   "sha256": "4b52e467403d4d67109514446f7cbaa542a236f2735fe3d06ca1c821ad053b18",
    "with_coords": 400,
    "feeds": [
     "aa-iowa.org",
@@ -3892,9 +3897,9 @@
    "country": "US",
    "state": "TN",
    "meetings": 2312,
-   "bytes": 1103305,
-   "sha256": "31ff70176449c1eecd89760313c8c9db9606996d905c6389c2b8379adbad6498",
-   "with_coords": 2120,
+   "bytes": 1103959,
+   "sha256": "f3eed44146ee3340d895c39d164d7cbf7fbef9e227767734f978f655a5ea0cbb",
+   "with_coords": 2121,
    "feeds": [
     "aanashville.org",
     "aawesttn.org",
@@ -3974,8 +3979,8 @@
    "country": "US",
    "state": "TX",
    "meetings": 8275,
-   "bytes": 3796212,
-   "sha256": "910a1a20cfa980da0a71a744a9f6e6465b0fcbd85c8c938713e5e9710cdc1f11",
+   "bytes": 3795234,
+   "sha256": "7e70f3ce4d36c13f0801ac0d785744009e3391d98929630b96aba051240267cc",
    "with_coords": 7722,
    "feeds": [
     "aa-shreveport.org",
@@ -4184,10 +4189,10 @@
    "file": "us-ut.json",
    "country": "US",
    "state": "UT",
-   "meetings": 713,
-   "bytes": 265988,
-   "sha256": "cb8455aec92ee139095a1daa4cd0f17225d5c892880252c39ebf773e6f27a7c8",
-   "with_coords": 694,
+   "meetings": 712,
+   "bytes": 265601,
+   "sha256": "9df805f19b64601c29db1f9789b6632320117bc5857b4ef520782c2ba96db866",
+   "with_coords": 693,
    "feeds": [
     "cachevalleyaa.org",
     "dixieaaoffice.com",
@@ -4238,10 +4243,10 @@
    "file": "us-va.json",
    "country": "US",
    "state": "VA",
-   "meetings": 2782,
-   "bytes": 1434443,
-   "sha256": "6b8dc661a7cf61d5e57e11e733b33026f2dbaab0e97f36db2c468a55a9134b8c",
-   "with_coords": 2452,
+   "meetings": 2776,
+   "bytes": 1431265,
+   "sha256": "cd6125d1ac96c4888f42325cc12af3203fb9ca1b9c6cfafa17799764940b62ab",
+   "with_coords": 2446,
    "feeds": [
     "aarichmond.org",
     "aaroanoke.org",
@@ -4316,10 +4321,10 @@
    "file": "us-vt.json",
    "country": "US",
    "state": "VT",
-   "meetings": 523,
-   "bytes": 248745,
-   "sha256": "99264b87f4f374f8a19b90155b19c67970167b34b492bad3c668862d436be89d",
-   "with_coords": 414,
+   "meetings": 521,
+   "bytes": 247403,
+   "sha256": "883e2a74e3f897d6c3881f627f097b890fb4bc094d3d8c26b7c118b70064877f",
+   "with_coords": 412,
    "feeds": [
     "aavt.org"
    ],
@@ -4351,10 +4356,10 @@
    "file": "us-wa.json",
    "country": "US",
    "state": "WA",
-   "meetings": 4687,
-   "bytes": 2319476,
-   "sha256": "7d6779fd88aef962d51bc0a291ac977aed51dd608be181b4e4667f4e49a2ceac",
-   "with_coords": 3764,
+   "meetings": 4684,
+   "bytes": 2313866,
+   "sha256": "afc638f697f9363822eacadf6c959c366eea647b64659786c316d2a1a54d9d2f",
+   "with_coords": 3762,
    "feeds": [
     "3citiesaa.org",
     "aaspokane.org",
@@ -4448,8 +4453,8 @@
    "country": "US",
    "state": "WI",
    "meetings": 1950,
-   "bytes": 835364,
-   "sha256": "a630b60435c7a49185c5f585445067040843262cdb25d0e13dacdec0e9650623",
+   "bytes": 835302,
+   "sha256": "ebf9e3e07b2c4883c7a8245a98fc37b4fcf4b61d35654475899c21feb1239ef1",
    "with_coords": 1763,
    "feeds": [
     "aa-iowa.org",
@@ -4536,10 +4541,10 @@
    "file": "us-wv.json",
    "country": "US",
    "state": "WV",
-   "meetings": 75,
-   "bytes": 34277,
-   "sha256": "d592fa9d16e6e08c34429a52564c8670ea60e1c70d3c32f3edc8cf318c53855a",
-   "with_coords": 75,
+   "meetings": 76,
+   "bytes": 34881,
+   "sha256": "be40439163e42f5e5a9726541ad876572af473137ce213a67734043c3a46687b",
+   "with_coords": 76,
    "feeds": [
     "aacentralohio.org",
     "aavirginia.org",
@@ -4574,10 +4579,10 @@
    "file": "us-wy.json",
    "country": "US",
    "state": "WY",
-   "meetings": 364,
-   "bytes": 164432,
-   "sha256": "4e39d1690b558923aaf21ce29546db955db03b23765cf45f46dc4501cc900b81",
-   "with_coords": 355,
+   "meetings": 358,
+   "bytes": 161828,
+   "sha256": "f3c4e147bd3668368c47f220192eb60a0bff048473a87358ced1bb56128de9ac",
+   "with_coords": 349,
    "feeds": [
     "wyomingaa.org"
    ],
@@ -4625,8 +4630,7 @@
     193821,
     193822,
     193825,
-    193826,
-    193830
+    193826
    ]
   }
  ],
@@ -4635,29 +4639,29 @@
    "name": "Los Angeles Central Office",
    "homepage": "https://lacoaa.org",
    "status": "local",
-   "meetings": 3565,
+   "meetings": 3564,
    "duplicates": 319
   },
   "aa-acadiana.org": {
    "name": "Acadiana Area Central Office",
    "homepage": "https://aa-acadiana.org/",
-   "status": "fetched (187 KB)",
-   "meetings": 175,
-   "as_of": "2026-11-02"
+   "status": "fetched (188 KB)",
+   "meetings": 176,
+   "as_of": "2026-11-09"
   },
   "aa-cedarrapids.org": {
    "name": "Answer Plus Answering Service",
    "homepage": "https://www.aa-cedarrapids.org",
    "status": "fetched (111 KB)",
    "meetings": 108,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aa-dc.org": {
    "name": "Washington Area Intergroup Association",
    "homepage": "https://aa-dc.org/",
-   "status": "fetched (1125 KB)",
-   "meetings": 1006,
-   "as_of": "2026-11-02",
+   "status": "fetched (1124 KB)",
+   "meetings": 1005,
+   "as_of": "2026-11-09",
    "duplicates": 19
   },
   "aa-district14.org": {
@@ -4670,7 +4674,7 @@
   "aa-eci.org": {
    "name": "District 12 Answering Service",
    "homepage": "https://aa-eci.org/",
-   "status": "fetched (72 KB)",
+   "status": "not modified",
    "meetings": 77,
    "as_of": "2026-11-02",
    "duplicates": 1
@@ -4680,7 +4684,7 @@
    "homepage": "https://www.aa-iowa.org/",
    "status": "fetched (1372 KB)",
    "meetings": 648,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 9
    },
@@ -4691,7 +4695,7 @@
    "homepage": "https://aa-mississippi.org",
    "status": "fetched (964 KB)",
    "meetings": 743,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 4
    },
@@ -4700,9 +4704,9 @@
   "aa-oregon.org": {
    "name": "Oregon Area 58",
    "homepage": "https://www.aa-oregon.org/",
-   "status": "fetched (316 KB)",
+   "status": "fetched (313 KB)",
    "meetings": 270,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 3
    },
@@ -4713,7 +4717,7 @@
    "homepage": "https://aapalmbeachcounty.org/",
    "status": "fetched (485 KB)",
    "meetings": 494,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 3,
     "no_day_or_time": 1
@@ -4725,7 +4729,7 @@
    "homepage": "https://aa-semi.org",
    "status": "fetched (1816 KB)",
    "meetings": 1453,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 9
    },
@@ -4736,14 +4740,14 @@
    "homepage": "https://aa-swla.org",
    "status": "fetched (53 KB)",
    "meetings": 57,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aa-tulareco.org": {
    "name": "Tulare County Central Office",
    "homepage": "https://aa-tulareco.org/",
    "status": "fetched (219 KB)",
    "meetings": 199,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 1
    }
@@ -4753,14 +4757,14 @@
    "homepage": "https://www.aa52centraloffice.org/wp/",
    "status": "fetched (174 KB)",
    "meetings": 171,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aaalbanyny.org": {
    "name": "Capital District Central Office",
    "homepage": "https://aaalbanyny.org/",
-   "status": "fetched (1607 KB)",
-   "meetings": 1350,
-   "as_of": "2026-11-02",
+   "status": "fetched (1613 KB)",
+   "meetings": 1357,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 7
    },
@@ -4772,22 +4776,21 @@
    "homepage": "https://aaauburn.org",
    "status": "fetched (53 KB)",
    "meetings": 55,
-   "as_of": "2026-11-02",
-   "timezone_fixed": 4
+   "as_of": "2026-11-09"
   },
   "aabutte-glenn.org": {
    "name": "North Valley Central Office",
    "homepage": "https://aabutte-glenn.org/",
    "status": "fetched (174 KB)",
    "meetings": 156,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aacentralohio.org": {
    "name": "Central Ohio Group Fellowship Intergroup",
    "homepage": "https://aacentralohio.org/",
-   "status": "fetched (906 KB)",
-   "meetings": 833,
-   "as_of": "2026-11-02",
+   "status": "fetched (913 KB)",
+   "meetings": 834,
+   "as_of": "2026-11-09",
    "duplicates": 8
   },
   "aaci11.org": {
@@ -4795,33 +4798,33 @@
    "homepage": "https://www.aaci11.org/",
    "status": "fetched (49 KB)",
    "meetings": 48,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aacincinnati.org": {
    "name": "Cincinnati Intergroup Office",
    "homepage": "https://aacincinnati.org/",
-   "status": "fetched (730 KB)",
-   "meetings": 673,
-   "as_of": "2026-11-02",
+   "status": "fetched (728 KB)",
+   "meetings": 671,
+   "as_of": "2026-11-09",
    "duplicates": 11
   },
   "aacomm.org": {
    "name": "Central Office of Mid-Missouri ( C.O.M.M. )",
    "homepage": "https://aacomm.org/",
-   "status": "fetched (162 KB)",
+   "status": "fetched (163 KB)",
    "meetings": 112,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 7
    },
-   "duplicates": 80
+   "duplicates": 81
   },
   "aad5.org": {
    "name": "Illinois District 5: Quincy/Pleasant Hill/Pittsfield/Mt. Sterling",
    "homepage": "https://aad5.org",
    "status": "fetched (23 KB)",
    "meetings": 25,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "other_fellowship": 2,
     "no_day_or_time": 1
@@ -4832,7 +4835,7 @@
    "homepage": "https://aadavis.org",
    "status": "fetched (169 KB)",
    "meetings": 148,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 6
    },
@@ -4843,7 +4846,7 @@
    "homepage": "https://aadaytononline.org/",
    "status": "fetched (417 KB)",
    "meetings": 395,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 2,
     "no_day_or_time": 2
@@ -4855,7 +4858,7 @@
    "homepage": "https://aadesmoines.org/",
    "status": "fetched (367 KB)",
    "meetings": 255,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 1
    },
@@ -4866,20 +4869,20 @@
    "homepage": "https://aadistrict11.ca",
    "status": "fetched (87 KB)",
    "meetings": 72,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aadistrict51.org": {
    "name": "District 51 Answering Service",
    "homepage": "https://aadistrict51.org/",
-   "status": "fetched (211 KB)",
-   "meetings": 194,
-   "as_of": "2026-11-02",
+   "status": "fetched (210 KB)",
+   "meetings": 193,
+   "as_of": "2026-11-09",
    "duplicates": 2
   },
   "aaflagler.org": {
    "name": "Flagler County Intergroup",
    "homepage": "https://aaflagler.org/",
-   "status": "fetched (69 KB)",
+   "status": "http_400 (stale kept)",
    "meetings": 60,
    "as_of": "2026-11-02"
   },
@@ -4888,21 +4891,21 @@
    "homepage": "https://aafloridakeys.org/",
    "status": "fetched (97 KB)",
    "meetings": 96,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aafsig.org": {
    "name": "Fort Smith Area Intergroup/Central Office",
    "homepage": "https://aafsig.org/",
-   "status": "fetched (78 KB)",
-   "meetings": 82,
-   "as_of": "2026-11-02"
+   "status": "fetched (79 KB)",
+   "meetings": 83,
+   "as_of": "2026-11-09"
   },
   "aaftwayne.org": {
    "name": "Fort Wayne Area Intergroup",
    "homepage": "https://www.aafortwayne.org/",
    "status": "fetched (183 KB)",
    "meetings": 196,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 3
   },
   "aahalifax.org": {
@@ -4910,21 +4913,21 @@
    "homepage": "https://www.aahalifax.org/",
    "status": "fetched (90 KB)",
    "meetings": 88,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aahalton.org": {
    "name": "Halton Service Office",
    "homepage": "https://aahalton.org/",
    "status": "fetched (78 KB)",
    "meetings": 63,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aahamilton.org": {
    "name": "A.A. Central Office",
    "homepage": "https://www.aahamilton.org",
-   "status": "not modified",
+   "status": "fetched (79 KB)",
    "meetings": 83,
-   "as_of": "2026-10-26",
+   "as_of": "2026-11-09",
    "duplicates": 4
   },
   "aaharrisburg.org": {
@@ -4932,7 +4935,7 @@
    "homepage": "https://www.aaharrisburg.org",
    "status": "fetched (192 KB)",
    "meetings": 182,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 1,
     "no_day_or_time": 1
@@ -4942,28 +4945,28 @@
   "aahernando.org": {
    "name": "Hernando County Intergroup",
    "homepage": "https://aahernando.org/",
-   "status": "fetched (89 KB)",
-   "meetings": 94,
-   "as_of": "2026-11-02"
+   "status": "fetched (90 KB)",
+   "meetings": 95,
+   "as_of": "2026-11-09"
   },
   "aahouston.org": {
    "name": "Intergroup Association Inc.",
    "homepage": "https://aahouston.org/",
-   "status": "fetched (2062 KB)",
-   "meetings": 1921,
-   "as_of": "2026-11-02",
+   "status": "fetched (2056 KB)",
+   "meetings": 1914,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 16,
     "other_fellowship": 1
    },
-   "duplicates": 24
+   "duplicates": 25
   },
   "aahumboldtdelnorte.org": {
    "name": "Humboldt del Norte Intergroup",
    "homepage": "https://aahumboldtdelnorte.org",
    "status": "fetched (186 KB)",
    "meetings": 169,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 10
    }
@@ -4973,7 +4976,7 @@
    "homepage": "https://aahuntsvilleal.com",
    "status": "fetched (193 KB)",
    "meetings": 181,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 5
    },
@@ -4984,7 +4987,7 @@
    "homepage": "https://aaigo.net/",
    "status": "fetched (53 KB)",
    "meetings": 61,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "no_day_or_time": 1
    }
@@ -4992,20 +4995,20 @@
   "aainlandempire.org": {
    "name": "Inland Empire Central Office",
    "homepage": "https://aainlandempire.org",
-   "status": "fetched (1160 KB)",
-   "meetings": 979,
-   "as_of": "2026-11-02",
+   "status": "fetched (1126 KB)",
+   "meetings": 962,
+   "as_of": "2026-11-09",
    "dropped": {
-    "inactive": 5
+    "inactive": 2
    },
-   "duplicates": 53
+   "duplicates": 39
   },
   "aainpalmbeach.org": {
    "name": "So. Palm Beach County Intergroup Inc.",
    "homepage": "https://www.aainpalmbeach.org",
    "status": "fetched (351 KB)",
    "meetings": 332,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 2
    },
@@ -5016,21 +5019,21 @@
    "homepage": "https://aaithaca.org",
    "status": "fetched (72 KB)",
    "meetings": 63,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aajci.org": {
    "name": "Jefferson County Intergroup",
    "homepage": "https://aajci.org/jefferson-county-intergroup/",
    "status": "fetched (42 KB)",
    "meetings": 49,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aakenaipeninsula.org": {
    "name": "Kenai Peninsula Intergroup",
    "homepage": "https://aakenaipeninsula.org/",
    "status": "fetched (60 KB)",
    "meetings": 0,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "no_day_or_time": 75
    }
@@ -5038,7 +5041,7 @@
   "aalakesumter.org": {
    "name": "Lake Sumter Central Office",
    "homepage": "https://aalakesumter.org",
-   "status": "fetched (169 KB)",
+   "status": "not modified",
    "meetings": 176,
    "as_of": "2026-11-02",
    "timezone_fixed": 172
@@ -5048,7 +5051,7 @@
    "homepage": "https://aalansingmi.org/",
    "status": "fetched (294 KB)",
    "meetings": 286,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "other_fellowship": 20
    },
@@ -5058,24 +5061,24 @@
   "aalv.org": {
    "name": "ABE Intergroup",
    "homepage": "https://www.aalv.org",
-   "status": "fetched (226 KB)",
-   "meetings": 212,
-   "as_of": "2026-11-02"
+   "status": "fetched (227 KB)",
+   "meetings": 213,
+   "as_of": "2026-11-09"
   },
   "aamadisonwi.org": {
    "name": "Madison Area Intergroup Central Office",
    "homepage": "https://aamadisonwi.org/",
    "status": "fetched (643 KB)",
    "meetings": 515,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 8
   },
   "aamanitoba.org": {
    "name": "Manitoba Central Office",
    "homepage": "https://aamanitoba.org/",
-   "status": "fetched (270 KB)",
-   "meetings": 407,
-   "as_of": "2026-11-02",
+   "status": "fetched (269 KB)",
+   "meetings": 406,
+   "as_of": "2026-11-09",
    "dropped": {
     "temporarily_closed": 2
    },
@@ -5086,26 +5089,26 @@
    "homepage": "https://aamaui.org/",
    "status": "fetched (161 KB)",
    "meetings": 151,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aamesaaz.org": {
    "name": "East Valley Intergroup Inc.",
    "homepage": "https://aamesaaz.org/",
-   "status": "fetched (582 KB)",
-   "meetings": 563,
-   "as_of": "2026-11-02",
+   "status": "fetched (586 KB)",
+   "meetings": 570,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 2,
     "no_day_or_time": 1
    },
-   "duplicates": 84
+   "duplicates": 82
   },
   "aaminneapolis.org": {
    "name": "Greater Minneapolis Intergroup",
    "homepage": "https://aaminneapolis.org/",
    "status": "fetched (924 KB)",
    "meetings": 976,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 2
    },
@@ -5115,11 +5118,11 @@
    "name": "AA Minnesota (Areas 35/36)",
    "homepage": "https://aaminnesota.org",
    "status": "fetched (2173 KB)",
-   "meetings": 1541,
-   "as_of": "2026-11-02",
+   "meetings": 1540,
+   "as_of": "2026-11-09",
    "dropped": {
     "no_day_or_time": 2,
-    "inactive": 24
+    "inactive": 25
    },
    "pin_dropped": 1,
    "duplicates": 380
@@ -5127,16 +5130,16 @@
   "aamonterey.org": {
    "name": "Monterey Bay Area Intergroup",
    "homepage": "https://www.aamonterey.org",
-   "status": "fetched (191 KB)",
+   "status": "fetched (192 KB)",
    "meetings": 151,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aamyrtlebeach.org": {
    "name": "Grand Strand Intergroup",
    "homepage": "https://aamyrtlebeach.org/",
    "status": "fetched (280 KB)",
    "meetings": 268,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 1
    }
@@ -5144,9 +5147,9 @@
   "aanaples.org": {
    "name": "Naples Area Intergroup",
    "homepage": "https://aanaples.org/",
-   "status": "fetched (234 KB)",
-   "meetings": 325,
-   "as_of": "2026-11-02",
+   "status": "fetched (233 KB)",
+   "meetings": 323,
+   "as_of": "2026-11-09",
    "dropped": {
     "other_fellowship": 3,
     "no_day_or_time": 1
@@ -5157,7 +5160,7 @@
    "homepage": "https://aanashville.org/",
    "status": "fetched (866 KB)",
    "meetings": 1000,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 21
   },
   "aanc33.org": {
@@ -5165,13 +5168,13 @@
    "homepage": "https://aanc33.org/",
    "status": "fetched (185 KB)",
    "meetings": 129,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 1
   },
   "aanc52.org": {
    "name": "District 52 Moore Lee Scotland Hoke & Richmond Countries",
    "homepage": "https://aanc52.org",
-   "status": "fetched (79 KB)",
+   "status": "not modified",
    "meetings": 74,
    "as_of": "2026-11-02",
    "dropped": {
@@ -5183,7 +5186,7 @@
    "homepage": "https://aaneok.org/",
    "status": "fetched (512 KB)",
    "meetings": 530,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 13
   },
   "aanorcal.org": {
@@ -5191,7 +5194,7 @@
    "homepage": "https://aanorcal.org/",
    "status": "fetched (180 KB)",
    "meetings": 172,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 1
    },
@@ -5200,22 +5203,22 @@
   "aanorthcarolina.org": {
    "name": "North Carolina Area 51",
    "homepage": "https://aanorthcarolina.org",
-   "status": "fetched (3714 KB)",
-   "meetings": 1277,
-   "as_of": "2026-11-02",
+   "status": "fetched (3709 KB)",
+   "meetings": 1274,
+   "as_of": "2026-11-09",
    "dropped": {
-    "no_day_or_time": 3,
     "other_fellowship": 5,
-    "inactive": 14
+    "inactive": 14,
+    "no_day_or_time": 2
    },
-   "duplicates": 1782
+   "duplicates": 1781
   },
   "aanorthport.org": {
    "name": "Intergroup Service Comm of the 5 th Dist Inc.",
    "homepage": "https://aanorthport.org",
    "status": "fetched (332 KB)",
    "meetings": 291,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 4
    }
@@ -5223,31 +5226,30 @@
   "aaocalamarion.org": {
    "name": "Intergroup 17",
    "homepage": "https://www.aaocalamarion.org",
-   "status": "fetched (169 KB)",
-   "meetings": 166,
-   "as_of": "2026-11-02",
+   "status": "fetched (161 KB)",
+   "meetings": 167,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 1
-   },
-   "duplicates": 9
+   }
   },
   "aaoklahoma.org": {
    "name": "aaoklahoma.org",
    "homepage": "https://aaoklahoma.org/",
-   "status": "fetched (1770 KB)",
+   "status": "fetched (1771 KB)",
    "meetings": 10,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 6
    },
-   "duplicates": 1527
+   "duplicates": 1528
   },
   "aaoregon-district21.org": {
    "name": "AA Oregon District 21 Mid-Willamette Valley",
    "homepage": "https://aaoregon-district21.org",
    "status": "fetched (121 KB)",
    "meetings": 115,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "timezone_fixed": 32
   },
   "aapensacola.org": {
@@ -5255,7 +5257,7 @@
    "homepage": "https://aapensacola.org/",
    "status": "fetched (185 KB)",
    "meetings": 182,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 1
    }
@@ -5263,21 +5265,21 @@
   "aaphoenix.org": {
    "name": "Salt River Intergroup, Inc.",
    "homepage": "https://aaphoenix.org/",
-   "status": "fetched (1998 KB)",
-   "meetings": 1258,
-   "as_of": "2026-11-02",
+   "status": "fetched (2004 KB)",
+   "meetings": 1250,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 2,
     "no_day_or_time": 1
    },
-   "duplicates": 644
+   "duplicates": 658
   },
   "aapinalcounty.org": {
    "name": "Alcoholics Anonymous - District 12-121",
    "homepage": "https://aapinalcounty.org",
-   "status": "fetched (71 KB)",
-   "meetings": 71,
-   "as_of": "2026-11-02",
+   "status": "fetched (65 KB)",
+   "meetings": 70,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 1
    }
@@ -5287,7 +5289,7 @@
    "homepage": "https://aapinellas.org/",
    "status": "fetched (806 KB)",
    "meetings": 668,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 23
    },
@@ -5298,35 +5300,35 @@
    "homepage": "https://aaplacer.org",
    "status": "fetched (264 KB)",
    "meetings": 255,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aaquadcities.org": {
    "name": "II Iowa Intergroup",
    "homepage": "http://www.aaquadcities.org",
    "status": "fetched (221 KB)",
    "meetings": 214,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aaregina.com": {
    "name": "Regina Alcoholics Anonymous Office",
    "homepage": "https://aaregina.org/",
    "status": "fetched (92 KB)",
    "meetings": 83,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aargvdist10.org": {
    "name": "District 10 AA",
    "homepage": "https://aargvdist10.org",
    "status": "fetched (52 KB)",
    "meetings": 49,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aarichmond.org": {
    "name": "Richmond Intergroup Inc.",
    "homepage": "https://aarichmond.org/",
-   "status": "fetched (377 KB)",
-   "meetings": 383,
-   "as_of": "2026-11-02",
+   "status": "fetched (376 KB)",
+   "meetings": 382,
+   "as_of": "2026-11-09",
    "duplicates": 1
   },
   "aaroanoke.org": {
@@ -5334,7 +5336,7 @@
    "homepage": "https://aaroanoke.org/",
    "status": "fetched (97 KB)",
    "meetings": 89,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "no_day_or_time": 1
    }
@@ -5351,7 +5353,7 @@
    "homepage": "https://aasanantonio.org/",
    "status": "fetched (1129 KB)",
    "meetings": 897,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 2
    },
@@ -5361,17 +5363,20 @@
    "name": "San Diego Central Office",
    "homepage": "https://aasandiego.org/",
    "status": "fetched (1295 KB)",
-   "meetings": 1251,
-   "as_of": "2026-11-02",
+   "meetings": 1250,
+   "as_of": "2026-11-09",
+   "dropped": {
+    "inactive": 1
+   },
    "pin_dropped": 2,
    "duplicates": 34
   },
   "aasanjose.org": {
    "name": "Santa Clara County Intergroup C.O.",
    "homepage": "https://aasanjose.org/",
-   "status": "fetched (470 KB)",
-   "meetings": 699,
-   "as_of": "2026-11-02",
+   "status": "fetched (468 KB)",
+   "meetings": 696,
+   "as_of": "2026-11-09",
    "geocoded": 523,
    "duplicates": 25
   },
@@ -5388,34 +5393,34 @@
    "homepage": "https://aasaskatoon.org/",
    "status": "fetched (74 KB)",
    "meetings": 76,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aascv.org": {
    "name": "SCV Central Office of A.A.",
    "homepage": "https://aascv.org/",
    "status": "fetched (191 KB)",
    "meetings": 157,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aasepia.org": {
    "name": "South Eastern Penna Intergroup Association",
    "homepage": "https://aasepia.org/",
    "status": "fetched (2101 KB)",
-   "meetings": 1830,
-   "as_of": "2026-11-02",
+   "meetings": 1833,
+   "as_of": "2026-11-09",
    "dropped": {
-    "inactive": 28,
+    "inactive": 27,
     "no_day_or_time": 1
    },
    "timezone_fixed": 2,
-   "duplicates": 36
+   "duplicates": 35
   },
   "aasfmarin.org": {
    "name": "San Francisco and Marin Intergroup",
    "homepage": "https://aasfmarin.org",
-   "status": "fetched (1699 KB)",
-   "meetings": 862,
-   "as_of": "2026-11-02",
+   "status": "fetched (1707 KB)",
+   "meetings": 866,
+   "as_of": "2026-11-09",
    "geocoded": 60,
    "duplicates": 12
   },
@@ -5424,7 +5429,7 @@
    "homepage": "https://aasj.org/",
    "status": "fetched (523 KB)",
    "meetings": 390,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 8
   },
   "aasolanosouth.org": {
@@ -5432,7 +5437,7 @@
    "homepage": "https://aasolanosouth.org/",
    "status": "fetched (112 KB)",
    "meetings": 89,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 17
    }
@@ -5442,7 +5447,7 @@
    "homepage": "https://aaspokane.org/",
    "status": "fetched (262 KB)",
    "meetings": 241,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 2
   },
   "aaspringfield.org": {
@@ -5450,14 +5455,14 @@
    "homepage": "https://aaspringfield.org/",
    "status": "fetched (119 KB)",
    "meetings": 128,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aasrq.org": {
    "name": "Central Office of Sara-Mana Inc",
    "homepage": "https://www.aasrq.org",
    "status": "fetched (395 KB)",
    "meetings": 352,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 9
    },
@@ -5466,9 +5471,9 @@
   "aastl.org": {
    "name": "Central Services of A.A. (St. Louis Central Service Office)",
    "homepage": "https://aastl.org/",
-   "status": "fetched (879 KB)",
-   "meetings": 844,
-   "as_of": "2026-11-02",
+   "status": "fetched (955 KB)",
+   "meetings": 845,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 4
    },
@@ -5479,7 +5484,7 @@
    "homepage": "https://aastlucieintergroup.com/",
    "status": "fetched (161 KB)",
    "meetings": 144,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 11
    }
@@ -5489,7 +5494,7 @@
    "homepage": "https://www.aasyracuse.org",
    "status": "fetched (457 KB)",
    "meetings": 395,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 3
    },
@@ -5500,25 +5505,22 @@
    "homepage": "https://www.aatopeka.org",
    "status": "fetched (108 KB)",
    "meetings": 97,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aatoronto.org": {
    "name": "Toronto Intergroup",
    "homepage": "https://www.aatoronto.org",
-   "status": "fetched (709 KB)",
+   "status": "fetched (670 KB)",
    "meetings": 463,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 17
   },
   "aatucson.org": {
    "name": "Tucson Area Intergroup Inc.",
    "homepage": "https://aatucson.org/",
-   "status": "fetched (527 KB)",
+   "status": "fetched (526 KB)",
    "meetings": 518,
-   "as_of": "2026-11-02",
-   "dropped": {
-    "inactive": 1
-   },
+   "as_of": "2026-11-09",
    "duplicates": 2
   },
   "aaukiah.org": {
@@ -5526,14 +5528,14 @@
    "homepage": "https://aaukiah.org/",
    "status": "fetched (54 KB)",
    "meetings": 58,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aaventuracounty.org": {
    "name": "Ventura County Central Service Office",
    "homepage": "https://aaventuracounty.org/",
-   "status": "fetched (509 KB)",
+   "status": "fetched (525 KB)",
    "meetings": 522,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 3
    }
@@ -5543,7 +5545,7 @@
    "homepage": "https://aavictoria.ca/",
    "status": "fetched (179 KB)",
    "meetings": 191,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 3
    }
@@ -5551,49 +5553,49 @@
   "aavirginia.org": {
    "name": "Virginia Area 71",
    "homepage": "https://aavirginia.org",
-   "status": "fetched (3529 KB)",
-   "meetings": 1776,
-   "as_of": "2026-11-02",
+   "status": "fetched (3287 KB)",
+   "meetings": 1774,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 79,
     "no_day_or_time": 1
    },
-   "duplicates": 1047
+   "duplicates": 1044
   },
   "aavt.org": {
    "name": "Vermont Area 70",
    "homepage": "https://aavt.org",
-   "status": "fetched (546 KB)",
-   "meetings": 523,
-   "as_of": "2026-11-02"
+   "status": "fetched (543 KB)",
+   "meetings": 521,
+   "as_of": "2026-11-09"
   },
   "aawesttn.org": {
    "name": "Jackson/West Tennessee Intergroup",
    "homepage": "https://aawesttn.org/",
    "status": "fetched (107 KB)",
    "meetings": 112,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aawidistrict04.org": {
    "name": "District 04 Area 74",
    "homepage": "https://www.aawidistrict04.org/",
    "status": "fetched (29 KB)",
    "meetings": 29,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "aawilliamsburg.org": {
    "name": "Williamsburg Area Intergroup",
    "homepage": "https://aawilliamsburg.org/",
-   "status": "fetched (38 KB)",
-   "meetings": 64,
-   "as_of": "2026-11-02"
+   "status": "fetched (37 KB)",
+   "meetings": 63,
+   "as_of": "2026-11-09"
   },
   "aayaig.org": {
    "name": "Youngstown Area A.A. Intergroup",
    "homepage": "https://aayaig.org/",
    "status": "fetched (177 KB)",
    "meetings": 209,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 7
    },
@@ -5603,10 +5605,10 @@
    "name": "Yuma Intergroup",
    "homepage": "https://aayuma.com",
    "status": "fetched (103 KB)",
-   "meetings": 96,
-   "as_of": "2026-11-02",
+   "meetings": 97,
+   "as_of": "2026-11-09",
    "dropped": {
-    "inactive": 3
+    "inactive": 2
    }
   },
   "albuquerqueaa.org": {
@@ -5614,7 +5616,7 @@
    "homepage": "https://albuquerqueaa.org/",
    "status": "fetched (473 KB)",
    "meetings": 425,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "no_day_or_time": 2,
     "inactive": 3
@@ -5626,7 +5628,7 @@
    "homepage": "https://alcoholicosanonimosdallas.org",
    "status": "fetched (584 KB)",
    "meetings": 505,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 18
   },
   "amesaa.org": {
@@ -5634,33 +5636,33 @@
    "homepage": "https://www.amesaa.org",
    "status": "fetched (100 KB)",
    "meetings": 47,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 34
   },
   "area03.com": {
    "name": "Arizona Area 03 Meeting List",
    "homepage": "https://area03.com",
-   "status": "fetched (3944 KB)",
-   "meetings": 507,
-   "as_of": "2026-11-02",
+   "status": "fetched (3958 KB)",
+   "meetings": 501,
+   "as_of": "2026-11-09",
    "dropped": {
-    "inactive": 8,
+    "inactive": 6,
     "no_day_or_time": 1
    },
    "timezone_fixed": 2,
-   "duplicates": 2881
+   "duplicates": 2900
   },
   "area22indiana.org": {
    "name": "Northern Indiana Area 22",
    "homepage": "https://area22indiana.org",
-   "status": "fetched (934 KB)",
-   "meetings": 686,
-   "as_of": "2026-11-02",
+   "status": "fetched (1004 KB)",
+   "meetings": 684,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 18,
     "other_fellowship": 5
    },
-   "timezone_fixed": 257,
+   "timezone_fixed": 255,
    "duplicates": 205
   },
   "area23aa.org": {
@@ -5668,31 +5670,31 @@
    "homepage": "https://area23aa.org",
    "status": "fetched (120 KB)",
    "meetings": 112,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "area26.net": {
    "name": "Kentucky Area 26",
    "homepage": "https://area26.net/",
-   "status": "fetched (2027 KB)",
-   "meetings": 196,
-   "as_of": "2026-11-02",
+   "status": "fetched (2030 KB)",
+   "meetings": 200,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 6
    },
-   "timezone_fixed": 70,
-   "duplicates": 1154
+   "timezone_fixed": 67,
+   "duplicates": 1152
   },
   "area34aa.org": {
    "name": "West Michigan Area 34",
    "homepage": "https://area34aa.org",
-   "status": "fetched (1749 KB)",
-   "meetings": 702,
-   "as_of": "2026-11-02",
+   "status": "fetched (1756 KB)",
+   "meetings": 701,
+   "as_of": "2026-11-09",
    "dropped": {
-    "inactive": 23,
-    "no_day_or_time": 1
+    "inactive": 22,
+    "no_day_or_time": 2
    },
-   "duplicates": 846
+   "duplicates": 853
   },
   "area34district12.org": {
    "name": "District 12 of Area 34 Answering Service",
@@ -5708,14 +5710,14 @@
    "name": "Nebraska Area 41",
    "homepage": "https://www.area41.org/",
    "status": "fetched (1242 KB)",
-   "meetings": 674,
-   "as_of": "2026-11-02",
+   "meetings": 675,
+   "as_of": "2026-11-09",
    "dropped": {
     "other_fellowship": 3,
     "inactive": 1
    },
    "timezone_fixed": 45,
-   "duplicates": 499
+   "duplicates": 498
   },
   "area53aa.org": {
    "name": "Central Ohio Area 53",
@@ -5730,7 +5732,7 @@
    "homepage": "https://area55aa.org",
    "status": "fetched (460 KB)",
    "meetings": 430,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 6
    },
@@ -5739,23 +5741,23 @@
   "area59aa.org": {
    "name": "Eastern Pennsylvania Area 59",
    "homepage": "https://area59aa.org",
-   "status": "fetched (4047 KB)",
-   "meetings": 589,
-   "as_of": "2026-11-02",
+   "status": "fetched (3785 KB)",
+   "meetings": 586,
+   "as_of": "2026-11-09",
    "dropped": {
-    "inactive": 38,
+    "inactive": 37,
     "no_day_or_time": 2
    },
    "timezone_fixed": 2,
-   "duplicates": 2661
+   "duplicates": 2665
   },
   "area62.org": {
    "name": "South Carolina Area 62",
    "homepage": "https://area62.org",
    "status": "fetched (526 KB)",
-   "meetings": 888,
-   "as_of": "2026-11-02",
-   "geocoded": 1306,
+   "meetings": 887,
+   "as_of": "2026-11-09",
+   "geocoded": 1298,
    "duplicates": 471
   },
   "area63aa.org": {
@@ -5763,7 +5765,7 @@
    "homepage": "https://area63aa.org",
    "status": "fetched (472 KB)",
    "meetings": 405,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "other_fellowship": 9,
     "inactive": 1
@@ -5774,30 +5776,30 @@
   "area72aa.org": {
    "name": "Western Washington Area 72",
    "homepage": "https://area72aa.org",
-   "status": "fetched (5289 KB)",
+   "status": "fetched (5277 KB)",
    "meetings": 1277,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
-    "inactive": 211,
+    "inactive": 213,
     "no_day_or_time": 2
    },
    "timezone_fixed": 157,
-   "duplicates": 2554
+   "duplicates": 2546
   },
   "area74.org": {
    "name": "Northern Wisconsin Area 74",
    "homepage": "https://area74.org",
    "status": "fetched (162 KB)",
    "meetings": 176,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "timezone_fixed": 36
   },
   "area78.org": {
    "name": "Red Deer Area 78-24 Hour Answering Service",
    "homepage": "https://area78aa.org/",
-   "status": "fetched (1429 KB)",
+   "status": "fetched (1515 KB)",
    "meetings": 300,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 15
    },
@@ -5809,7 +5811,7 @@
    "homepage": "https://area82aa.org/meetings/",
    "status": "fetched (207 KB)",
    "meetings": 200,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 2
    },
@@ -5818,9 +5820,9 @@
   "area92aa.org": {
    "name": "Washington East Area 92",
    "homepage": "https://area92aa.org",
-   "status": "fetched (1184 KB)",
-   "meetings": 760,
-   "as_of": "2026-11-02",
+   "status": "fetched (1187 KB)",
+   "meetings": 759,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 2
    },
@@ -5829,39 +5831,39 @@
   "arkansascentraloffice.org": {
    "name": "Arkansas Central Service Office",
    "homepage": "https://arkansascentraloffice.org/",
-   "status": "fetched (1049 KB)",
-   "meetings": 764,
-   "as_of": "2026-11-02",
+   "status": "fetched (970 KB)",
+   "meetings": 767,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 34
    },
-   "duplicates": 132
+   "duplicates": 133
   },
   "atlantaaa.org": {
    "name": "Athens Central Office",
    "homepage": "https://atlantaaa.org/",
-   "status": "fetched (1578 KB)",
-   "meetings": 1436,
-   "as_of": "2026-11-02",
+   "status": "fetched (1571 KB)",
+   "meetings": 1430,
+   "as_of": "2026-11-09",
    "duplicates": 11
   },
   "austinaa.org": {
    "name": "Hill Country Intergroup (Austin)",
    "homepage": "https://austinaa.org/",
-   "status": "fetched (1047 KB)",
-   "meetings": 961,
-   "as_of": "2026-11-02",
+   "status": "fetched (1051 KB)",
+   "meetings": 966,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 4
    },
-   "duplicates": 81
+   "duplicates": 80
   },
   "baltimoreaa.org": {
    "name": "Baltimore Intergroup Council of A.A.",
    "homepage": "https://baltimoreaa.org/",
    "status": "fetched (777 KB)",
    "meetings": 716,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 1
    },
@@ -5872,33 +5874,33 @@
    "homepage": "https://barrieaa.com/",
    "status": "fetched (65 KB)",
    "meetings": 60,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "baycountyaa.org": {
    "name": "Bay County Unity Intergroup",
    "homepage": "https://baycountyaa.org",
    "status": "fetched (42 KB)",
    "meetings": 55,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "bcyukonaa.org": {
    "name": "BC/Yukon Area 79",
    "homepage": "https://bcyukonaa.org",
-   "status": "fetched (1250 KB)",
-   "meetings": 761,
-   "as_of": "2026-11-02",
+   "status": "fetched (1255 KB)",
+   "meetings": 766,
+   "as_of": "2026-11-09",
    "dropped": {
-    "inactive": 24
+    "inactive": 23
    },
-   "timezone_fixed": 36,
+   "timezone_fixed": 37,
    "duplicates": 354
   },
   "birminghamaa.org": {
    "name": "Birmingham Intergroup",
    "homepage": "https://birminghamaa.org/wp/",
-   "status": "fetched (279 KB)",
-   "meetings": 259,
-   "as_of": "2026-11-02",
+   "status": "fetched (281 KB)",
+   "meetings": 260,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 1
    },
@@ -5909,23 +5911,23 @@
    "homepage": "https://www.bluegrassintergroup.org",
    "status": "fetched (503 KB)",
    "meetings": 413,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "timezone_fixed": 3,
    "duplicates": 1
   },
   "booneaa.org": {
    "name": "Boone Intergroup",
    "homepage": "https://booneaa.org/",
-   "status": "fetched (74 KB)",
-   "meetings": 74,
-   "as_of": "2026-11-02"
+   "status": "fetched (70 KB)",
+   "meetings": 70,
+   "as_of": "2026-11-09"
   },
   "bouldercountyaa.com": {
    "name": "AA Boulder County Central Office",
    "homepage": "https://bouldercountyaa.com",
    "status": "fetched (322 KB)",
    "meetings": 255,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 1
   },
   "bowlinggreenaa.org": {
@@ -5933,14 +5935,14 @@
    "homepage": "https://bowlinggreenaa.org",
    "status": "fetched (73 KB)",
    "meetings": 67,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "buffaloaany.org": {
    "name": "Buffalo Central Office",
    "homepage": "https://buffaloaany.org/",
    "status": "fetched (503 KB)",
    "meetings": 449,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 9
    },
@@ -5951,14 +5953,14 @@
    "homepage": "https://cachevalleyaa.org",
    "status": "fetched (30 KB)",
    "meetings": 31,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "calgaryaa.org": {
    "name": "Central Service Office of A.A.",
    "homepage": "https://calgaryaa.org/",
    "status": "fetched (527 KB)",
    "meetings": 442,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 2
    }
@@ -5968,14 +5970,14 @@
    "homepage": "https://capeatlanticaa.org/",
    "status": "fetched (443 KB)",
    "meetings": 397,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "capecodaa.net": {
    "name": "Cape Cod Intergroup",
    "homepage": "https://capecodaa.net/",
    "status": "fetched (372 KB)",
    "meetings": 344,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 4
    },
@@ -5984,9 +5986,9 @@
   "cbiaa.org": {
    "name": "Coastal Bend Intergroup Association",
    "homepage": "https://www.cbiaa.org",
-   "status": "fetched (280 KB)",
-   "meetings": 262,
-   "as_of": "2026-11-02",
+   "status": "fetched (278 KB)",
+   "meetings": 260,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 1,
     "no_day_or_time": 1
@@ -6008,7 +6010,7 @@
    "homepage": "https://cjiaa.org/",
    "status": "fetched (235 KB)",
    "meetings": 240,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 1
   },
   "centralmountain.org": {
@@ -6016,16 +6018,16 @@
    "homepage": "https://centralmountain.org/",
    "status": "fetched (83 KB)",
    "meetings": 85,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "centralwest2district3aa.org": {
    "name": "AA Central West District 3",
    "homepage": "https://centralwest2district3aa.org/",
    "status": "fetched (41 KB)",
-   "meetings": 35,
-   "as_of": "2026-11-02",
+   "meetings": 34,
+   "as_of": "2026-11-09",
    "dropped": {
-    "inactive": 5
+    "inactive": 6
    }
   },
   "centralwest4district5aa.org": {
@@ -6033,7 +6035,7 @@
    "homepage": "https://centralwest4district5aa.org",
    "status": "fetched (42 KB)",
    "meetings": 40,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "cflintergroup.org": {
    "name": "Central Florida Intergroup Service (Orlando Area)",
@@ -6046,9 +6048,9 @@
   "chattanooga-aa.com": {
    "name": "Chattanooga Area Central Office",
    "homepage": "https://chattanooga-aa.com/",
-   "status": "fetched (329 KB)",
-   "meetings": 288,
-   "as_of": "2026-11-02",
+   "status": "fetched (331 KB)",
+   "meetings": 290,
+   "as_of": "2026-11-09",
    "timezone_fixed": 2
   },
   "cmia32.org": {
@@ -6056,7 +6058,7 @@
    "homepage": "https://www.cmia32.org",
    "status": "fetched (597 KB)",
    "meetings": 744,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 41,
     "other_fellowship": 37
@@ -6066,24 +6068,24 @@
   "cnia30.org": {
    "name": "CNIA District 30",
    "homepage": "https://cnia30.org",
-   "status": "URLError [Errno 60] Operation timed out (stale kept)",
+   "status": "fetched (55 KB)",
    "meetings": 66,
-   "as_of": "2026-10-26"
+   "as_of": "2026-11-09"
   },
   "coigaa.org": {
    "name": "Central Oregon Intergroup",
    "homepage": "https://coigaa.org/",
-   "status": "fetched (179 KB)",
-   "meetings": 175,
-   "as_of": "2026-11-02",
+   "status": "fetched (180 KB)",
+   "meetings": 176,
+   "as_of": "2026-11-09",
    "duplicates": 1
   },
   "coloradospringsaa.org": {
    "name": "Colorado Springs Area Service Office",
    "homepage": "https://www.coloradospringsaa.org/",
-   "status": "fetched (365 KB)",
+   "status": "fetched (364 KB)",
    "meetings": 296,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 2
   },
   "coosavalleyaa.org": {
@@ -6091,14 +6093,14 @@
    "homepage": "https://coosavalleyaa.org",
    "status": "fetched (90 KB)",
    "meetings": 95,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "csoaamaine.org": {
    "name": "Central Service Office",
    "homepage": "https://csoaamaine.org",
-   "status": "fetched (875 KB)",
+   "status": "fetched (876 KB)",
    "meetings": 681,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "no_day_or_time": 6,
     "inactive": 2
@@ -6108,9 +6110,9 @@
   "ct-aa.org": {
    "name": "Connecticut Area 11",
    "homepage": "https://ct-aa.org",
-   "status": "fetched (1900 KB)",
+   "status": "fetched (1758 KB)",
    "meetings": 1849,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 34
    },
@@ -6122,7 +6124,7 @@
    "homepage": "https://aa.cviaa.org/",
    "status": "fetched (365 KB)",
    "meetings": 351,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 8
    },
@@ -6131,20 +6133,20 @@
   "d12aa.org": {
    "name": "District 12 Office 24 Hr. Answering Service",
    "homepage": "https://district12.eamo.org/",
-   "status": "fetched (120 KB)",
-   "meetings": 102,
-   "as_of": "2026-11-02",
+   "status": "fetched (121 KB)",
+   "meetings": 103,
+   "as_of": "2026-11-09",
    "dropped": {
     "no_day_or_time": 1
    },
-   "timezone_fixed": 95
+   "timezone_fixed": 96
   },
   "d19area86.ca": {
    "name": "District 19 Telephone Answering Service",
    "homepage": "https://www.d19area86.ca",
    "status": "fetched (89 KB)",
    "meetings": 1,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 62
   },
   "d35pa-aa.org": {
@@ -6152,7 +6154,7 @@
    "homepage": "https://www.d35pa-aa.org",
    "status": "fetched (107 KB)",
    "meetings": 93,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 6
    }
@@ -6162,15 +6164,15 @@
    "homepage": "https://daccaa.org/",
    "status": "fetched (1136 KB)",
    "meetings": 1087,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 37
   },
   "district05.org": {
    "name": "DISTRICT 05 of AREA 74",
    "homepage": "https://district05.org",
-   "status": "fetched (114 KB)",
-   "meetings": 114,
-   "as_of": "2026-11-02",
+   "status": "fetched (113 KB)",
+   "meetings": 113,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 5
    }
@@ -6180,7 +6182,7 @@
    "homepage": "https://district10nia.org",
    "status": "fetched (193 KB)",
    "meetings": 155,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 3,
     "no_day_or_time": 2
@@ -6192,21 +6194,21 @@
    "homepage": "https://www.district22aa.org/",
    "status": "fetched (24 KB)",
    "meetings": 25,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "district48aa.org": {
    "name": "Williamsport Answering Service",
    "homepage": "https://district48aa.org/",
    "status": "fetched (49 KB)",
    "meetings": 50,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "dixieaaoffice.com": {
    "name": "Dixie Central Office",
    "homepage": "https://dixieaaoffice.com",
-   "status": "fetched (101 KB)",
+   "status": "fetched (102 KB)",
    "meetings": 111,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "timezone_fixed": 1,
    "duplicates": 1
   },
@@ -6215,28 +6217,28 @@
    "homepage": "https://downeastintergroup.org/",
    "status": "fetched (187 KB)",
    "meetings": 188,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "timezone_fixed": 1
   },
   "eamo.org": {
    "name": "Eastern Missouri Area 38",
    "homepage": "https://eamo.org",
    "status": "fetched (1410 KB)",
-   "meetings": 14,
-   "as_of": "2026-11-02",
+   "meetings": 18,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 13,
     "no_day_or_time": 1
    },
    "timezone_fixed": 2,
-   "duplicates": 1255
+   "duplicates": 1251
   },
   "eastbayaa.org": {
    "name": "Eastbay Intergroup Central Office",
    "homepage": "https://eastbayaa.org/",
-   "status": "fetched (1173 KB)",
+   "status": "fetched (1174 KB)",
    "meetings": 833,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "other_fellowship": 1
    },
@@ -6247,7 +6249,7 @@
    "homepage": "https://edmontonaa.org/",
    "status": "fetched (454 KB)",
    "meetings": 318,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 3
    },
@@ -6256,9 +6258,9 @@
   "etiaa.org": {
    "name": "East Tennessee Intergroup",
    "homepage": "https://www.etiaa.org",
-   "status": "fetched (592 KB)",
-   "meetings": 468,
-   "as_of": "2026-11-02",
+   "status": "fetched (586 KB)",
+   "meetings": 469,
+   "as_of": "2026-11-09",
    "duplicates": 2
   },
   "flagstaffaa.org": {
@@ -6266,14 +6268,14 @@
    "homepage": "https://flagstaffaa.org/",
    "status": "fetched (117 KB)",
    "meetings": 118,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "fortworthaa.org": {
    "name": "Central Office of Fort Worth",
    "homepage": "https://fortworthaa.org/",
-   "status": "not modified",
-   "meetings": 1006,
-   "as_of": "2026-10-26",
+   "status": "fetched (1131 KB)",
+   "meetings": 1008,
+   "as_of": "2026-11-09",
    "dropped": {
     "no_day_or_time": 1,
     "inactive": 1
@@ -6285,7 +6287,7 @@
    "homepage": "https://www.fresnoaa.org",
    "status": "fetched (745 KB)",
    "meetings": 664,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 43
   },
   "geneseecountyaa.org": {
@@ -6293,7 +6295,7 @@
    "homepage": "https://www.geneseecountyaa.org/",
    "status": "fetched (213 KB)",
    "meetings": 185,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "other_fellowship": 4,
     "no_day_or_time": 1
@@ -6303,30 +6305,30 @@
   "grandrapidsaa.org": {
    "name": "Kent County Central Office",
    "homepage": "https://grandrapidsaa.org/",
-   "status": "fetched (662 KB)",
-   "meetings": 675,
-   "as_of": "2026-11-02",
+   "status": "fetched (669 KB)",
+   "meetings": 681,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 10,
-    "no_day_or_time": 1
+    "no_day_or_time": 2
    },
    "coords_cleared": 1,
    "geocoded": 1,
-   "duplicates": 13
+   "duplicates": 14
   },
   "grantspassaa.com": {
    "name": "Central Office of Southern Oregon",
    "homepage": "https://www.grantspassaa.com",
    "status": "fetched (76 KB)",
    "meetings": 71,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "greenbayaa.org": {
    "name": "Green Bay Area Central Office, Inc.",
    "homepage": "https://www.greenbayaa.org",
    "status": "fetched (90 KB)",
    "meetings": 91,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 1
    }
@@ -6336,7 +6338,7 @@
    "homepage": "https://gulfcoastaa.org/",
    "status": "fetched (49 KB)",
    "meetings": 50,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 2
    }
@@ -6346,7 +6348,7 @@
    "homepage": "https://hacoaa.org/",
    "status": "fetched (630 KB)",
    "meetings": 550,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 111,
     "no_day_or_time": 2
@@ -6358,7 +6360,7 @@
    "homepage": "https://hagerstownaa.org/",
    "status": "fetched (62 KB)",
    "meetings": 61,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 1
    }
@@ -6368,7 +6370,7 @@
    "homepage": "https://www.heartlandintergroup.org/",
    "status": "fetched (282 KB)",
    "meetings": 202,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 4
    },
@@ -6377,9 +6379,9 @@
   "idahoarea18aa.org": {
    "name": "Idaho Area 18",
    "homepage": "https://idahoarea18aa.org",
-   "status": "fetched (669 KB)",
-   "meetings": 656,
-   "as_of": "2026-11-02",
+   "status": "fetched (668 KB)",
+   "meetings": 655,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 8,
     "no_day_or_time": 1
@@ -6392,7 +6394,7 @@
    "homepage": "https://indyaa.org/",
    "status": "fetched (441 KB)",
    "meetings": 459,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 2
    },
@@ -6401,19 +6403,16 @@
   "intergroup5.org": {
    "name": "Intergroup 5 Inc.",
    "homepage": "https://intergroup5.org/",
-   "status": "fetched (154 KB)",
-   "meetings": 140,
-   "as_of": "2026-11-02",
-   "dropped": {
-    "no_day_or_time": 1
-   }
+   "status": "fetched (152 KB)",
+   "meetings": 139,
+   "as_of": "2026-11-09"
   },
   "jccoaa.org": {
    "name": "A.A. Jackson County Central Office",
    "homepage": "https://jccoaa.org/",
    "status": "fetched (112 KB)",
    "meetings": 113,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 2
   },
   "jeffersonfob.wordpress.com": {
@@ -6421,25 +6420,25 @@
    "homepage": "https://aaheartofva.org/",
    "status": "fetched (152 KB)",
    "meetings": 132,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "kc-aa.org": {
    "name": "Kansas City Area Central Office",
    "homepage": "https://kc-aa.org/",
-   "status": "fetched (1705 KB)",
+   "status": "fetched (1704 KB)",
    "meetings": 673,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 1
    },
-   "duplicates": 705
+   "duplicates": 704
   },
   "kerncountyaa.com": {
    "name": "Kern County AA Central Office",
    "homepage": "https://kerncountyaa.com",
    "status": "fetched (172 KB)",
    "meetings": 200,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 3
   },
   "kingstonaa.org": {
@@ -6447,7 +6446,7 @@
    "homepage": "https://www.kingstonaa.org",
    "status": "fetched (37 KB)",
    "meetings": 41,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 1
    }
@@ -6457,19 +6456,19 @@
    "homepage": "https://klciaa.org/",
    "status": "fetched (47 KB)",
    "meetings": 51,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "ks-aa.org": {
    "name": "Kansas Area 25",
    "homepage": "https://ks-aa.org",
-   "status": "fetched (1574 KB)",
-   "meetings": 786,
-   "as_of": "2026-11-02",
+   "status": "fetched (1681 KB)",
+   "meetings": 785,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 7
    },
    "timezone_fixed": 5,
-   "duplicates": 651
+   "duplicates": 650
   },
   "ladistrict4.org": {
    "name": "Northeast Louisiana District 4",
@@ -6484,7 +6483,7 @@
    "homepage": "https://lancasteraa.org",
    "status": "fetched (139 KB)",
    "meetings": 141,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 1
    }
@@ -6492,9 +6491,9 @@
   "leecountyaa.org": {
    "name": "Lee County Area Intergroup",
    "homepage": "https://leecountyaa.org/",
-   "status": "fetched via curl (377 KB)",
+   "status": "fetched via curl (378 KB)",
    "meetings": 330,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 4
    },
@@ -6505,29 +6504,29 @@
    "homepage": "https://livingstonareaintergroup.org/",
    "status": "fetched (59 KB)",
    "meetings": 45,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "louisvilleaa.org": {
    "name": "Greater Louisville Intergroup Inc",
    "homepage": "https://loukyaa.org/",
-   "status": "fetched (637 KB)",
-   "meetings": 537,
-   "as_of": "2026-11-02"
+   "status": "fetched (646 KB)",
+   "meetings": 544,
+   "as_of": "2026-11-09"
   },
   "loukyaa.org": {
    "name": "Louisville AA Intergroup",
    "homepage": "https://loukyaa.org",
-   "status": "fetched (637 KB)",
+   "status": "fetched (646 KB)",
    "meetings": 0,
-   "as_of": "2026-11-02",
-   "duplicates": 537
+   "as_of": "2026-11-09",
+   "duplicates": 544
   },
   "lvcentraloffice.org": {
    "name": "Las Vegas Intergroup",
    "homepage": "https://www.lvcentraloffice.org",
-   "status": "fetched (1188 KB)",
-   "meetings": 1148,
-   "as_of": "2026-11-02",
+   "status": "fetched (1189 KB)",
+   "meetings": 1149,
+   "as_of": "2026-11-09",
    "duplicates": 9
   },
   "mansfieldaa.org": {
@@ -6535,14 +6534,14 @@
    "homepage": "https://mansfieldaa.org/",
    "status": "fetched (49 KB)",
    "meetings": 46,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "martincountyaa.org": {
    "name": "Intergroup of Martin County",
    "homepage": "https://martincountyaa.org/",
    "status": "fetched (161 KB)",
    "meetings": 143,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 2
    },
@@ -6553,7 +6552,7 @@
    "homepage": "https://www.memphis-aa.org",
    "status": "fetched (357 KB)",
    "meetings": 385,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 4
   },
   "mendocinocoastaa.com": {
@@ -6561,29 +6560,29 @@
    "homepage": "https://mendocinocoastaa.com/",
    "status": "fetched (48 KB)",
    "meetings": 47,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "miamiaa.org": {
    "name": "Central Miami Intergroup",
    "homepage": "https://miamiaa.org/",
    "status": "fetched (10 KB)",
    "meetings": 7,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "mobileaa.org": {
    "name": "Southwest Alabama Central Office, Inc.",
    "homepage": "https://mobileaa.org/",
    "status": "fetched (87 KB)",
    "meetings": 107,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 1
   },
   "moorecountyaa.org": {
    "name": "Sandhills Intergroup",
    "homepage": "https://moorecountyaa.org/",
-   "status": "fetched (93 KB)",
-   "meetings": 2,
-   "as_of": "2026-11-02",
+   "status": "fetched (92 KB)",
+   "meetings": 1,
+   "as_of": "2026-11-09",
    "dropped": {
     "other_fellowship": 3
    },
@@ -6594,15 +6593,15 @@
    "homepage": "https://nanaimoaa.org/",
    "status": "fetched (148 KB)",
    "meetings": 128,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "timezone_fixed": 94
   },
   "nassauny-aa.org": {
    "name": "Nassau Intergroup",
    "homepage": "https://nassauintergroup.org/",
-   "status": "fetched (771 KB)",
-   "meetings": 610,
-   "as_of": "2026-11-02",
+   "status": "fetched (769 KB)",
+   "meetings": 609,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 1
    },
@@ -6611,20 +6610,20 @@
   "ndiaa.org": {
    "name": "Northern Delaware Intergroup",
    "homepage": "https://ndiaa.org/",
-   "status": "fetched (218 KB)",
-   "meetings": 222,
-   "as_of": "2026-11-02",
+   "status": "fetched (229 KB)",
+   "meetings": 229,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 1
    },
-   "duplicates": 1
+   "duplicates": 9
   },
   "neflaa.org": {
    "name": "Northeast Florida Intergroup",
    "homepage": "https://neflaa.org/",
-   "status": "fetched (722 KB)",
-   "meetings": 702,
-   "as_of": "2026-11-02",
+   "status": "fetched (728 KB)",
+   "meetings": 708,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 2,
     "no_day_or_time": 1
@@ -6635,18 +6634,18 @@
   "nenyaa.org": {
    "name": "Northeastern New York Area 48",
    "homepage": "https://nenyaa.org",
-   "status": "fetched (1746 KB)",
-   "meetings": 20,
-   "as_of": "2026-11-02",
+   "status": "fetched (1673 KB)",
+   "meetings": 26,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 3
    },
-   "duplicates": 1343
+   "duplicates": 1341
   },
   "nhaa.net": {
    "name": "New Hampshire Area Service Office",
    "homepage": "https://nhaa.net/",
-   "status": "fetched (913 KB)",
+   "status": "not modified",
    "meetings": 798,
    "as_of": "2026-11-02",
    "dropped": {
@@ -6657,28 +6656,29 @@
   "nm-aa.org": {
    "name": "New Mexico Area 46",
    "homepage": "https://nm-aa.org",
-   "status": "http_403 (stale kept)",
-   "meetings": 476,
-   "as_of": "2026-10-19",
+   "status": "fetched (1257 KB)",
+   "meetings": 463,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 14,
     "no_day_or_time": 2
    },
-   "duplicates": 529
+   "duplicates": 539
   },
   "northcentralflaa.org": {
    "name": "North Central Florida Intergroup",
    "homepage": "https://aagainesville.org/",
    "status": "fetched (156 KB)",
-   "meetings": 173,
-   "as_of": "2026-11-02"
+   "meetings": 172,
+   "as_of": "2026-11-09",
+   "duplicates": 1
   },
   "nosdco-aa.org": {
    "name": "No. San Diego Co. Central Office",
    "homepage": "https://ncsandiegoaa.org/",
-   "status": "fetched (1042 KB)",
-   "meetings": 789,
-   "as_of": "2026-11-02",
+   "status": "fetched (1043 KB)",
+   "meetings": 790,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 3
    },
@@ -6689,7 +6689,7 @@
    "homepage": "https://nwpi.net",
    "status": "fetched (159 KB)",
    "meetings": 153,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 1
   },
   "nwta66.org": {
@@ -6697,34 +6697,34 @@
    "homepage": "https://nwta66.org",
    "status": "fetched (705 KB)",
    "meetings": 637,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "timezone_fixed": 59,
    "duplicates": 137
   },
   "nyintergroup.org": {
    "name": "Inter-Group Association of A.A. of New York, Inc.",
    "homepage": "https://www.nyintergroup.org/",
-   "status": "fetched (3767 KB)",
-   "meetings": 2523,
-   "as_of": "2026-11-02",
+   "status": "fetched (3726 KB)",
+   "meetings": 2492,
+   "as_of": "2026-11-09",
    "dropped": {
-    "inactive": 8
+    "inactive": 7
    },
-   "duplicates": 354
+   "duplicates": 355
   },
   "oahucentraloffice.com": {
    "name": "Oahu A.A. Intergroup of Hawaii",
    "homepage": "https://www.oahuaa.org/",
    "status": "fetched (370 KB)",
    "meetings": 268,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "oc-aa.org": {
    "name": "Orange County Central Office",
    "homepage": "https://www.oc-aa.org",
-   "status": "fetched (1997 KB)",
-   "meetings": 1779,
-   "as_of": "2026-11-02",
+   "status": "fetched (2007 KB)",
+   "meetings": 1787,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 1,
     "no_day_or_time": 1
@@ -6736,14 +6736,14 @@
    "homepage": "https://ocaa.org/",
    "status": "fetched (29 KB)",
    "meetings": 31,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "okcintergroup.org": {
    "name": "Intergroup Service Office Inc.",
    "homepage": "https://okcintergroup.org/",
    "status": "fetched (1093 KB)",
    "meetings": 962,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 6
    },
@@ -6753,10 +6753,10 @@
    "name": "Omaha Central Office",
    "homepage": "https://www.omahaaa.org",
    "status": "fetched (645 KB)",
-   "meetings": 633,
-   "as_of": "2026-11-02",
+   "meetings": 632,
+   "as_of": "2026-11-09",
    "dropped": {
-    "inactive": 8
+    "inactive": 9
    },
    "duplicates": 5
   },
@@ -6765,21 +6765,21 @@
    "homepage": "https://orangenyaa.org/",
    "status": "fetched (155 KB)",
    "meetings": 162,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "osceolacountyintergroup.org": {
    "name": "Osceola County Intergroup",
    "homepage": "https://osceolacountyintergroup.org",
    "status": "fetched (88 KB)",
    "meetings": 78,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "ottawaaa.org": {
    "name": "Ottawa Area Intergroup",
    "homepage": "https://ottawaaa.org/",
    "status": "fetched (343 KB)",
    "meetings": 251,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 10
    }
@@ -6787,9 +6787,9 @@
   "pdxaa.com": {
    "name": "Portland Area Intergroup",
    "homepage": "https://www.pdxaa.org/",
-   "status": "fetched (971 KB)",
-   "meetings": 583,
-   "as_of": "2026-11-02",
+   "status": "fetched (981 KB)",
+   "meetings": 592,
+   "as_of": "2026-11-09",
    "duplicates": 343
   },
   "pembrokeaa.org": {
@@ -6797,46 +6797,46 @@
    "homepage": "https://pembrokeaa.org/",
    "status": "fetched (32 KB)",
    "meetings": 24,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "peterboroughaa.org": {
    "name": "Kawartha District Intergroup",
    "homepage": "https://peterboroughaa.org/",
    "status": "fetched (45 KB)",
    "meetings": 47,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "poconointergroupaa.org": {
    "name": "Pocono Intergroup (Answering Service)",
    "homepage": "https://poconointergroupaa.org/",
    "status": "fetched (113 KB)",
    "meetings": 99,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "prescottaa.org": {
    "name": "Prescott Area Intergroup Association",
    "homepage": "https://prescottaa.org/",
    "status": "fetched (166 KB)",
    "meetings": 153,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "pugetsoundaa.org": {
    "name": "Puget Sound AA",
    "homepage": "https://www.pugetsoundaa.org/",
-   "status": "fetched (686 KB)",
-   "meetings": 697,
-   "as_of": "2026-11-02",
+   "status": "fetched (681 KB)",
+   "meetings": 696,
+   "as_of": "2026-11-09",
    "dropped": {
-    "inactive": 10
+    "inactive": 11
    },
-   "duplicates": 7
+   "duplicates": 2
   },
   "queensaa.org": {
    "name": "Queens Intergroup of A.A.",
    "homepage": "https://queensaa.org/",
    "status": "fetched (364 KB)",
    "meetings": 326,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 1,
     "no_day_or_time": 1
@@ -6848,14 +6848,14 @@
    "homepage": "https://quintewestaa.org/",
    "status": "fetched (34 KB)",
    "meetings": 28,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "raleighaa.com": {
    "name": "Tri-County Intergroup",
    "homepage": "https://raleighaa.com/",
-   "status": "fetched (435 KB)",
-   "meetings": 385,
-   "as_of": "2026-11-02",
+   "status": "fetched (444 KB)",
+   "meetings": 383,
+   "as_of": "2026-11-09",
    "duplicates": 1
   },
   "readingberksintergroup.org": {
@@ -6863,14 +6863,14 @@
    "homepage": "https://readingberksintergroup.org",
    "status": "fetched (169 KB)",
    "meetings": 138,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "rhodeisland-aa.org": {
    "name": "R.I. Central Service Office",
    "homepage": "https://rhodeisland-aa.org/",
    "status": "fetched (704 KB)",
    "meetings": 709,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 1
    },
@@ -6881,14 +6881,14 @@
    "homepage": "https://district70aa.org/",
    "status": "fetched (245 KB)",
    "meetings": 216,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "sacslaa.org": {
    "name": "Sacramento Area Intergroup",
    "homepage": "https://sacslaa.org",
    "status": "fetched (11 KB)",
    "meetings": 9,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "saginawaa.org": {
    "name": "Saginaw Valley Answering Service",
@@ -6902,23 +6902,23 @@
    "homepage": "https://santafeaa.org/",
    "status": "fetched (152 KB)",
    "meetings": 110,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "savannahaa.com": {
    "name": "Savannah Intergroup Association Inc.",
    "homepage": "https://savannahaa.com/",
    "status": "fetched (157 KB)",
    "meetings": 164,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "seattleaa.org": {
    "name": "Greater Seattle Intergroup",
    "homepage": "https://www.seattleaa.org",
-   "status": "fetched (1898 KB)",
-   "meetings": 1403,
-   "as_of": "2026-11-02",
+   "status": "fetched (2030 KB)",
+   "meetings": 1401,
+   "as_of": "2026-11-09",
    "dropped": {
-    "inactive": 198,
+    "inactive": 199,
     "no_day_or_time": 1
    },
    "duplicates": 14
@@ -6928,21 +6928,21 @@
    "homepage": "https://www.shoalsaa.org",
    "status": "fetched (119 KB)",
    "meetings": 114,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "sloaa.org": {
    "name": "Central Coast Central Office Intergroup",
    "homepage": "https://www.sloaa.org",
    "status": "fetched (384 KB)",
    "meetings": 357,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "southbayaa.org": {
    "name": "All South Bay Central Office",
    "homepage": "https://asbco.org/",
    "status": "fetched (376 KB)",
    "meetings": 406,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 3,
     "no_day_or_time": 1
@@ -6954,24 +6954,24 @@
    "homepage": "https://southernillinoisaa.org/",
    "status": "fetched (43 KB)",
    "meetings": 43,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "southwesternindianaaa.org": {
    "name": "Southwestern Indiana Central",
    "homepage": "https://southwesternindianaaa.org/",
    "status": "fetched (178 KB)",
    "meetings": 136,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "timezone_fixed": 7
   },
   "suffolkny-aa.org": {
    "name": "Suffolk Intergroup Association",
    "homepage": "https://suffolkny-aa.org/",
-   "status": "fetched (914 KB)",
-   "meetings": 832,
-   "as_of": "2026-11-02",
+   "status": "fetched (830 KB)",
+   "meetings": 834,
+   "as_of": "2026-11-09",
    "dropped": {
-    "inactive": 22
+    "inactive": 19
    },
    "duplicates": 33
   },
@@ -6980,7 +6980,7 @@
    "homepage": "https://tcio.org",
    "status": "fetched (325 KB)",
    "meetings": 268,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 17
    },
@@ -6989,16 +6989,16 @@
   "temeculacentraloffice.org": {
    "name": "Southwestern Riverside County Central Service Office Inc.",
    "homepage": "https://www.temeculacentraloffice.org",
-   "status": "fetched (264 KB)",
-   "meetings": 228,
-   "as_of": "2026-11-02"
+   "status": "fetched (265 KB)",
+   "meetings": 229,
+   "as_of": "2026-11-09"
   },
   "tidewaterintergroup.org": {
    "name": "Tidewater Intergroup",
    "homepage": "https://tidewaterintergroup.org",
-   "status": "fetched (472 KB)",
-   "meetings": 331,
-   "as_of": "2026-11-02",
+   "status": "fetched (469 KB)",
+   "meetings": 329,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 25
    },
@@ -7020,14 +7020,14 @@
    "homepage": "https://tricountyaa.org",
    "status": "fetched (132 KB)",
    "meetings": 134,
-   "as_of": "2026-11-02"
+   "as_of": "2026-11-09"
   },
   "tyler-aa.org": {
    "name": "Central Service Office",
    "homepage": "https://www.tyler-aa.org",
-   "status": "fetched (440 KB)",
-   "meetings": 472,
-   "as_of": "2026-11-02",
+   "status": "fetched (439 KB)",
+   "meetings": 471,
+   "as_of": "2026-11-09",
    "duplicates": 22
   },
   "upstateintergroup.org": {
@@ -7035,7 +7035,7 @@
    "homepage": "https://www.upstateintergroup.org/",
    "status": "fetched (360 KB)",
    "meetings": 303,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 2
    },
@@ -7046,13 +7046,13 @@
    "homepage": "https://valleyservicecenteraa.org/",
    "status": "fetched (209 KB)",
    "meetings": 167,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 1
   },
   "vancouveraa.ca": {
    "name": "Greater Vancouver Intergroup Society",
    "homepage": "https://vancouveraa.ca/",
-   "status": "URLError [Errno 60] Operation timed out (stale kept)",
+   "status": "URLError [Errno 54] Connection reset by peer (stale kept)",
    "meetings": 576,
    "as_of": "2026-09-21",
    "timezone_fixed": 1
@@ -7069,23 +7069,23 @@
    "homepage": "https://wamo-aa.org",
    "status": "fetched (1198 KB)",
    "meetings": 1008,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 63
   },
   "westcentralaa.org": {
    "name": "West/Central Intergroup of Maryland",
    "homepage": "https://westcentralaa.org/",
-   "status": "fetched (155 KB)",
-   "meetings": 141,
-   "as_of": "2026-11-02",
-   "duplicates": 2
+   "status": "fetched (154 KB)",
+   "meetings": 139,
+   "as_of": "2026-11-09",
+   "duplicates": 3
   },
   "westhawaiiaa.org": {
    "name": "West Hawaii Central Office",
    "homepage": "https://westhawaiiaa.org/",
    "status": "fetched (114 KB)",
    "meetings": 96,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 6,
     "no_day_or_time": 1
@@ -7096,7 +7096,7 @@
    "homepage": "https://westsidecentraloffice.com/",
    "status": "fetched (505 KB)",
    "meetings": 398,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 12,
     "no_day_or_time": 1
@@ -7107,7 +7107,7 @@
    "homepage": "https://wkintergroup.org",
    "status": "fetched (141 KB)",
    "meetings": 134,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 2
   },
   "wmd3aa.org": {
@@ -7115,34 +7115,34 @@
    "homepage": "https://wmd3aa.org",
    "status": "fetched (140 KB)",
    "meetings": 111,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "duplicates": 1
   },
   "wpaarea60.org": {
    "name": "Western Pennsylvania Area 60",
    "homepage": "https://wpaarea60.org",
-   "status": "fetched (1104 KB)",
+   "status": "fetched (1105 KB)",
    "meetings": 922,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "other_fellowship": 1,
     "inactive": 13
    },
-   "duplicates": 8
+   "duplicates": 9
   },
   "wvaadistrict7.org": {
    "name": "WV Area 73 District 7",
    "homepage": "https://www.wvaadistrict7.org/",
-   "status": "fetched (42 KB)",
-   "meetings": 37,
-   "as_of": "2026-11-02"
+   "status": "fetched (43 KB)",
+   "meetings": 38,
+   "as_of": "2026-11-09"
   },
   "wyomingaa.org": {
    "name": "Wyoming Area 76",
    "homepage": "https://wyomingaa.org",
-   "status": "fetched (399 KB)",
-   "meetings": 383,
-   "as_of": "2026-11-02",
+   "status": "fetched (393 KB)",
+   "meetings": 377,
+   "as_of": "2026-11-09",
    "dropped": {
     "inactive": 8
    },
@@ -7152,7 +7152,7 @@
   "york-pa-aa.org": {
    "name": "York Area Intergroup",
    "homepage": "https://york-pa-aa.org/",
-   "status": "fetched (138 KB)",
+   "status": "not modified",
    "meetings": 123,
    "as_of": "2026-11-02"
   },
@@ -7161,7 +7161,7 @@
    "homepage": "https://racinecentraloffice.org/",
    "status": "fetched (178 KB)",
    "meetings": 239,
-   "as_of": "2026-11-02",
+   "as_of": "2026-11-09",
    "dropped": {
     "other_fellowship": 1,
     "duplicate_slug": 5
@@ -7208,7 +7208,7 @@
    "name": "Central Office of Western Colorado",
    "homepage": "https://aa-westerncolorado.com",
    "status": "local",
-   "meetings": 370,
+   "meetings": 371,
    "duplicates": 95
   },
   "aabinghamton.org": {
@@ -7222,7 +7222,7 @@
    "name": "Boston Central Service",
    "homepage": "https://aaboston.org",
    "status": "local",
-   "meetings": 2351,
+   "meetings": 2343,
    "dropped": {
     "temporarily_closed": 12
    },
@@ -7239,14 +7239,14 @@
    "name": "Dallas Intergroup Association",
    "homepage": "https://aadallas.org",
    "status": "local",
-   "meetings": 1202,
-   "duplicates": 364
+   "meetings": 1204,
+   "duplicates": 363
   },
   "aadaytona.org": {
    "name": "Volusia County Intergroup",
    "homepage": "https://aadaytona.org",
    "status": "local",
-   "meetings": 308,
+   "meetings": 307,
    "coords_cleared": 1,
    "duplicates": 1
   },
@@ -7261,7 +7261,7 @@
    "name": "Miami-Dade Intergroup",
    "homepage": "https://aamiamidade.org",
    "status": "local",
-   "meetings": 697,
+   "meetings": 696,
    "duplicates": 2
   },
   "aanapa.org": {
@@ -7321,7 +7321,7 @@
    "name": "Akron Intergroup Council",
    "homepage": "https://akronaa.org",
    "status": "local",
-   "meetings": 351,
+   "meetings": 352,
    "dropped": {
     "temporarily_closed": 3
    },
@@ -7345,10 +7345,10 @@
    "name": "Tennessee Area 64 Assembly",
    "homepage": "https://area64assembly.org",
    "status": "local",
-   "meetings": 193,
+   "meetings": 192,
    "state_fixed": 8,
-   "timezone_fixed": 188,
-   "duplicates": 2087
+   "timezone_fixed": 187,
+   "duplicates": 2091
   },
   "ashevilleaa.org": {
    "name": "N.C. Mountain Central Office",
@@ -7368,7 +7368,7 @@
    "name": "Central Texas Intergroup",
    "homepage": "https://centexintergroup.com",
    "status": "local",
-   "meetings": 218,
+   "meetings": 219,
    "dropped": {
     "temporarily_closed": 13
    },
@@ -7423,7 +7423,7 @@
    "homepage": "https://eviaa.org",
    "status": "local",
    "meetings": 253,
-   "duplicates": 7
+   "duplicates": 527
   },
   "fayaa.org": {
    "name": "Bladen, Cumberland, Robeson Central Office",
@@ -7435,9 +7435,9 @@
    "name": "A.A. Qu\u00e9bec",
    "homepage": "https://meetings.aa-quebec.org",
    "status": "local",
-   "meetings": 1426,
+   "meetings": 1425,
    "dropped": {
-    "temporarily_closed": 22
+    "temporarily_closed": 23
    },
    "timezone_fixed": 17,
    "duplicates": 12
@@ -7446,7 +7446,7 @@
    "name": "Rochester Area Intergroup",
    "homepage": "https://meetings.rochesteraa.org",
    "status": "local",
-   "meetings": 358,
+   "meetings": 357,
    "duplicates": 23
   },
   "nemdaa.org": {
@@ -7468,7 +7468,7 @@
    "name": "\u00c1rea 77 Puerto Rico",
    "homepage": "https://pr-area77.org",
    "status": "local",
-   "meetings": 223,
+   "meetings": 225,
    "duplicates": 4
   },
   "puebloaa.org": {
@@ -7481,9 +7481,9 @@
    "name": "River Cities Central Office",
    "homepage": "https://rcco-aa.org",
    "status": "local",
-   "meetings": 154,
+   "meetings": 158,
    "timezone_fixed": 7,
-   "geocoded": 157,
+   "geocoded": 161,
    "duplicates": 3
   },
   "rocklandnyaa.org": {
@@ -7499,13 +7499,13 @@
    "name": "Central Office of Salt Lake City Inc.",
    "homepage": "https://saltlakeaa.org",
    "status": "local",
-   "meetings": 403
+   "meetings": 402
   },
   "santabarbaraaa.com": {
    "name": "Santa Barbara Central Office",
    "homepage": "https://santabarbaraaa.com",
    "status": "local",
-   "meetings": 215,
+   "meetings": 217,
    "dropped": {
     "temporarily_closed": 3
    }
@@ -7553,11 +7553,11 @@
    "name": "Montana Area 40",
    "homepage": "https://aa-montana.org",
    "status": "local",
-   "meetings": 848,
+   "meetings": 846,
    "dropped": {
     "duplicate_slug": 2
    },
-   "geocoded": 804,
+   "geocoded": 803,
    "duplicates": 2
   },
   "aabroward.org": {
@@ -7601,23 +7601,23 @@
    "name": "Milwaukee Central Office",
    "homepage": "https://aamilwaukee.com",
    "status": "local",
-   "meetings": 783,
+   "meetings": 784,
    "dropped": {
     "duplicate_slug": 6
    },
-   "geocoded": 763,
+   "geocoded": 764,
    "duplicates": 47
   },
   "aaneworleans.org": {
    "name": "Greater New Orleans Central Office",
    "homepage": "https://aaneworleans.org",
    "status": "local",
-   "meetings": 565,
+   "meetings": 561,
    "dropped": {
     "duplicate_slug": 14
    },
-   "geocoded": 16,
-   "duplicates": 22
+   "geocoded": 18,
+   "duplicates": 21
   },
   "aaspacecoast.org": {
    "name": "Space Coast (Brevard) Intergroup",
@@ -7637,18 +7637,18 @@
    "name": "Georgia Area 16",
    "homepage": "https://find.aageorgia.org",
    "status": "local",
-   "meetings": 1753,
+   "meetings": 1759,
    "dropped": {
     "duplicate_slug": 96
    },
    "geocoded": 6,
-   "duplicates": 970
+   "duplicates": 971
   },
   "nnjaa.org": {
    "name": "Northern New Jersey Intergroup",
    "homepage": "https://nnjaa.org",
    "status": "local",
-   "meetings": 1605,
+   "meetings": 1607,
    "geocoded": 41,
    "duplicates": 53
   },
